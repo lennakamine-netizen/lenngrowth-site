@@ -63,7 +63,7 @@ export default function ContactPage() {
     const mailtoBody = encodeURIComponent(
       `Name: ${formData.name}\nCompany: ${formData.company}\nService: ${formData.service}\nBudget: ${formData.budget}\n\n${formData.message}`
     );
-    window.location.href = `mailto:lenn.akamine@gmail.com?subject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
+    window.location.href = `mailto:lenn@lenngrowth.comsubject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
   };
 
   return (
