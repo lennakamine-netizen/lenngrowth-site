@@ -16,7 +16,7 @@ const footerLinks = {
   Connect: [
     { href: 'https://linkedin.com/in/lenn-a-growth', label: 'LinkedIn', external: true },
     { href: 'https://twitter.com', label: 'Twitter / X', external: true },
-    { href: 'mailto:lenn.akamine@gmail.com', label: 'Email', external: true },
+    { href: 'mailto:lenn@lenngrowth.com', label: 'Email', external: true },
   ],
 };
 
