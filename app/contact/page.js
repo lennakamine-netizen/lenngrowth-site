@@ -11,8 +11,8 @@ const contactMethods = [
       </svg>
     ),
     label: 'Email',
-    value: 'lenn.akamine@gmail.com',
-    href: 'mailto:lenn.akamine@gmail.com',
+    value: 'lenn@lenngrowth.com',
+    href: 'mailto:lenn@lenngrowth.co',
   },
   {
     icon: (
