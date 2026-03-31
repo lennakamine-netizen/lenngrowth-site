@@ -11,8 +11,8 @@ const contactMethods = [
       </svg>
     ),
     label: 'Email',
-    value: 'lenn.akamine@gmail.com',
-    href: 'mailto:lenn.akamine@gmail.com',
+    value: 'lenn@lenngrowth.com',
+    href: 'mailto:lenn@lenngrowth.com',
   },
   {
     icon: (
@@ -63,7 +63,7 @@ export default function ContactPage() {
     const mailtoBody = encodeURIComponent(
       `Name: ${formData.name}\nCompany: ${formData.company}\nService: ${formData.service}\nBudget: ${formData.budget}\n\n${formData.message}`
     );
-    window.location.href = `mailto:lenn.akamine@gmail.com?subject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
+    window.location.href = `mailto:lenn@lenngrowth.com?subject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
   };
 
   return (
