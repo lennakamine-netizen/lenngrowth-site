@@ -5,11 +5,11 @@ import Footer from '../components/Footer';
 export const metadata = {
   metadataBase: new URL('https://lenngrowth.com'),
   title: {
-    default: 'LennGrowth | AI-Powered Ecommerce & Marketing Growth',
+    default: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
     template: '%s | LennGrowth',
   },
   description:
-    'Scale your business with AI-powered ecommerce optimization, digital marketing, and automation. LennGrowth helps brands grow smarter and faster.',
+    'We help content-first businesses build durable online presence through clear strategy and deliberate execution. No shortcuts — just compounding growth.',
   keywords: [
     'ecommerce growth',
     'AI automation',
@@ -19,6 +19,7 @@ export const metadata = {
     'AI marketing',
     'growth strategy',
     'conversion optimization',
+    'SEO strategy',
   ],
   authors: [{ name: 'Lenn Akamine' }],
   openGraph: {
@@ -26,23 +27,23 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://lenngrowth.com',
     siteName: 'LennGrowth',
-    title: 'LennGrowth | AI-Powered Ecommerce & Marketing Growth',
+    title: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
     description:
-      'Scale your business with AI-powered ecommerce optimization, digital marketing, and automation.',
+      'Clear strategy and deliberate execution for content-first businesses. Ecommerce, marketing, and AI automation.',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'LennGrowth - AI-Powered Growth',
+        alt: 'LennGrowth — Compounding Growth Strategy',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LennGrowth | AI-Powered Ecommerce & Marketing Growth',
+    title: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
     description:
-      'Scale your business with AI-powered ecommerce optimization, digital marketing, and automation.',
+      'Clear strategy and deliberate execution for content-first businesses.',
   },
   robots: {
     index: true,
