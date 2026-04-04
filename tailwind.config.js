@@ -8,14 +8,17 @@ module.exports = {
     extend: {
       colors: {
         brand: {
-          charcoal: '#1C1C1A',
-          charcoalMid: '#2E2E2B',
-          cream: '#F5F4EF',
-          creamDark: '#EAE9E2',
-          amber: '#D4882A',
-          amberLight: '#F0A940',
-          forest: '#2A4034',
-          stone: '#7A7878',
+          charcoal: '#3D3833',
+          charcoalMid: '#4A4540',
+          cream: '#FAF8F5',
+          creamDark: '#F0EDE8',
+          warm: '#C4956A',
+          warmLight: '#D4A87A',
+          warmDark: '#A67B52',
+          sage: '#7A8F7E',
+          sageDark: '#5C6E5F',
+          stone: '#928B84',
+          stoneLight: '#B5AEA7',
         },
       },
       fontFamily: {
@@ -29,11 +32,7 @@ module.exports = {
         'h2': ['22px', { lineHeight: '1.3', fontWeight: '400' }],
       },
       letterSpacing: { 'caps': '0.08em' },
-      borderRadius: { 'card': '8px', 'btn': '2px' },
-      spacing: {
-        'xs': '4px', 'sm-space': '8px', 'md-space': '16px',
-        'lg-space': '32px', 'xl-space': '48px', '2xl-space': '64px',
-      },
+      borderRadius: { 'card': '12px', 'btn': '6px' },
     },
   },
   plugins: [],

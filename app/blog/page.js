@@ -1,122 +1,100 @@
 import Link from 'next/link';
-import SectionHeading from '../../components/SectionHeading';
 
 export const metadata = {
   title: 'Blog',
   description:
-    'No fluff, no filler. Tactical insights on ecommerce growth, paid acquisition, SEO, and AI automation for brands that want to move faster.',
+    'Practical tips on ecommerce, marketing, and AI automation for small business owners. Written by someone who actually does this stuff.',
 };
 
 const posts = [
   {
     slug: '#',
-    category: 'AI Automation',
+    category: 'AI',
     date: 'Coming Soon',
-    title: 'The 5 AI Tools That Replaced Half Our Client\'s Team (In a Good Way)',
+    title: '5 AI Tools That Actually Save Time (Not Just Sound Cool)',
     excerpt:
-      'These aren\'t gimmicks. These are the specific tools we deploy with clients to automate support, content, inventory, and reporting — saving 20+ hours a week.',
-    readTime: '8 min read',
+      'The specific tools I set up for clients to handle support, content, inventory, and reporting. Practical stuff, not hype.',
+    readTime: '8 min',
   },
   {
     slug: '#',
     category: 'Ecommerce',
     date: 'Coming Soon',
-    title: 'Your Product Pages Are Losing You Money. Here\'s the Fix.',
+    title: 'A Simple Product Page That Converts at 4%+',
     excerpt:
-      'The exact structure, copy framework, and trust signal placement that consistently pushes product pages past 4% conversion. Tested across 30+ stores.',
-    readTime: '6 min read',
+      'The structure and copy approach that consistently works. Nothing revolutionary — just clear, tested, effective.',
+    readTime: '6 min',
   },
   {
     slug: '#',
     category: 'Marketing',
     date: 'Coming Soon',
-    title: 'Your ROAS Is Stuck at 2x. Here\'s What\'s Actually Wrong.',
+    title: 'Why Your Ads Aren\'t Working (It\'s Probably Not Targeting)',
     excerpt:
-      'It\'s probably not your targeting. The 3 real reasons ecommerce brands plateau on Meta ads — and the framework we use to break through every time.',
-    readTime: '7 min read',
+      'The three most common reasons I see when ecommerce ads stall — and what to do about each one.',
+    readTime: '7 min',
   },
   {
     slug: '#',
-    category: 'AI Automation',
+    category: 'AI',
     date: 'Coming Soon',
-    title: 'How We Built a $40K/Month Email Machine Using AI',
+    title: 'Setting Up Email Automation With AI (Step by Step)',
     excerpt:
-      'The full playbook: AI-generated content, predictive send times, behavioral segmentation. One client went from $2K to $40K/month in email revenue in 90 days.',
-    readTime: '10 min read',
+      'How I help clients build email flows with AI-generated content and smart timing. The full walkthrough.',
+    readTime: '10 min',
   },
   {
     slug: '#',
-    category: 'Growth Strategy',
+    category: 'Strategy',
     date: 'Coming Soon',
-    title: 'Zero to $50K/Month: The DTC Launch Playbook We Actually Use',
+    title: 'Starting an Online Store? Here\'s What I\'d Do First.',
     excerpt:
-      'Not theory. This is the exact sequence — pre-launch list, content engine, paid acquisition, retention loops — we use to take brands from nothing to profitable.',
-    readTime: '12 min read',
+      'The order of operations I follow when launching a new ecommerce brand from scratch. Priorities matter.',
+    readTime: '12 min',
   },
   {
     slug: '#',
     category: 'Ecommerce',
     date: 'Coming Soon',
-    title: 'We Recovered 34% of Abandoned Carts. Most Brands Recover 5%.',
+    title: 'Cart Recovery That Goes Beyond "You Forgot Something"',
     excerpt:
-      'Basic "you left something behind" emails don\'t cut it anymore. Here\'s the multi-channel, AI-personalized recovery system that actually brings people back.',
-    readTime: '9 min read',
+      'The basic email isn\'t enough anymore. Here\'s what a proper recovery system looks like.',
+    readTime: '9 min',
   },
 ];
-
-const categories = ['All', 'AI Automation', 'Ecommerce', 'Marketing', 'Growth Strategy'];
 
 export default function BlogPage() {
   return (
     <>
       {/* Hero */}
-      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
-        <div className="max-w-4xl mx-auto text-center">
-          <span className="section-tag mb-6 block">Blog</span>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
-            Tactics that work. Not takes that <span className="accent-text">trend.</span>
+      <section className="section-padding pt-28 lg:pt-40">
+        <div className="max-w-3xl mx-auto text-center">
+          <span className="section-tag mb-4 block">Blog</span>
+          <h1 className="font-display text-4xl sm:text-5xl leading-[1.12] mb-6 text-brand-charcoal">
+            Things I&apos;ve learned <span className="accent-text">along the way.</span>
           </h1>
-          <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
-            Everything here is something we&apos;ve actually done with a real client. No roundup posts. No thought leadership for the sake of it. Just the playbooks.
+          <p className="text-brand-stone leading-relaxed max-w-xl mx-auto">
+            Practical tips on ecommerce, marketing, and AI. Written for busy people who just want to know what works.
           </p>
         </div>
       </section>
 
-      {/* Category Filters */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 pt-12 mb-12">
-        <div className="flex flex-wrap gap-2 justify-center">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              className={`px-4 py-2 rounded-btn text-xs font-sans font-medium uppercase tracking-caps transition-all duration-200 ${
-                cat === 'All'
-                  ? 'bg-brand-amber/10 text-brand-amber border border-brand-amber/30'
-                  : 'text-brand-stone hover:text-brand-charcoal border border-brand-stone/20 hover:border-brand-charcoal/30'
-              }`}
-            >
-              {cat}
-            </button>
-          ))}
-        </div>
-      </section>
-
       {/* Blog Grid */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 pb-20">
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-8">
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {posts.map((post, i) => (
             <article key={i} className="card overflow-hidden group hover:shadow-sm transition-all duration-300">
-              <div className="h-0.5 bg-brand-amber" />
               <div className="p-7">
                 <div className="flex items-center justify-between mb-4">
-                  <span className="badge-amber">{post.category}</span>
-                  <span className="font-mono text-[10px] text-brand-stone">{post.date}</span>
+                  <span className="badge-warm">{post.category}</span>
+                  <span className="text-xs text-brand-stone">{post.date}</span>
                 </div>
-                <h2 className="font-display text-h2 mb-3 text-brand-charcoal group-hover:text-brand-amber transition-colors leading-snug">
+                <h2 className="font-display text-h2 mb-3 text-brand-charcoal group-hover:text-brand-warm transition-colors leading-snug">
                   <Link href={post.slug}>{post.title}</Link>
                 </h2>
                 <p className="text-sm text-brand-stone leading-relaxed mb-5">{post.excerpt}</p>
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[10px] text-brand-stone">{post.readTime}</span>
+                  <span className="text-xs text-brand-stone">{post.readTime}</span>
                   <Link href={post.slug} className="btn-link">
                     Read <span>&rarr;</span>
                   </Link>
@@ -126,33 +104,32 @@ export default function BlogPage() {
           ))}
         </div>
 
-        <div className="mt-12 bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6 text-center max-w-2xl mx-auto">
+        <div className="mt-12 bg-brand-warm/5 border border-brand-warm/15 rounded-card p-6 text-center max-w-2xl mx-auto">
           <p className="text-sm text-brand-stone">
-            <strong className="text-brand-amber">Blog launching soon.</strong> These are previews of upcoming posts. Subscribe below to get notified when they go live.
+            <strong className="text-brand-warm">Coming soon.</strong> I&apos;m writing these now. Subscribe below if you want to know when they go live.
           </p>
         </div>
       </section>
 
-      {/* Newsletter CTA */}
-      <section className="section-padding bg-brand-charcoal">
-        <div className="max-w-2xl mx-auto text-center">
-          <h2 className="font-display text-2xl sm:text-3xl text-brand-cream mb-4">
-            Get the playbooks before they&apos;re <span className="accent-text">published.</span>
+      {/* Newsletter */}
+      <section className="section-padding bg-brand-creamDark">
+        <div className="max-w-xl mx-auto text-center">
+          <h2 className="font-display text-2xl sm:text-3xl text-brand-charcoal mb-4">
+            Want these in your inbox?
           </h2>
-          <p className="text-brand-cream/50 mb-8 text-sm">
-            One email per week. Real tactics, real numbers, zero filler. Read by founders and growth leads who don&apos;t have time for fluff.
+          <p className="text-brand-stone mb-8 text-sm">
+            One email a week. Short, useful, and easy to unsubscribe from.
           </p>
           <form className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
             <input
               type="email"
               placeholder="you@company.com"
-              className="flex-1 px-4 py-3 rounded-btn bg-brand-charcoalMid border border-white/10 text-brand-cream placeholder-brand-cream/30 focus:outline-none focus:border-brand-amber/50 focus:ring-1 focus:ring-brand-amber/50 text-sm font-sans"
+              className="flex-1 px-4 py-3 rounded-btn bg-white border border-brand-stoneLight/30 text-brand-charcoal placeholder-brand-stone/50 focus:outline-none focus:border-brand-warm/50 focus:ring-1 focus:ring-brand-warm/50 text-sm font-sans"
             />
-            <button type="submit" className="inline-flex items-center justify-center px-6 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300 whitespace-nowrap">
+            <button type="submit" className="btn-primary whitespace-nowrap">
               Subscribe
             </button>
           </form>
-          <p className="font-mono text-[10px] text-brand-cream/30 mt-3 uppercase tracking-caps">No spam. Unsubscribe anytime.</p>
         </div>
       </section>
     </>

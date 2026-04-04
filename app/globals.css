@@ -8,24 +8,22 @@
   html { scroll-behavior: smooth; }
   body {
     @apply bg-brand-cream text-brand-charcoal font-sans antialiased;
-    font-weight: 300; font-size: 14px; line-height: 1.7;
+    font-weight: 400; font-size: 15px; line-height: 1.7;
   }
-  ::selection { @apply bg-brand-amber/20 text-brand-charcoal; }
+  ::selection { @apply bg-brand-warm/20 text-brand-charcoal; }
   h1, h2 { @apply font-display font-normal; }
-  h3 { @apply font-sans font-medium text-xs uppercase tracking-caps; }
 }
 
 @layer components {
-  .accent-text { @apply text-brand-amberLight italic; font-family: 'DM Serif Display', Georgia, serif; }
-  .section-tag { @apply font-mono text-[10px] uppercase tracking-caps text-brand-amber; }
-  .card { @apply bg-brand-creamDark rounded-card p-8; }
-  .card-dark { @apply bg-brand-charcoalMid rounded-card p-8; }
-  .btn-primary { @apply inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300; }
-  .btn-outline { @apply inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-charcoal text-brand-charcoal hover:bg-brand-charcoal hover:text-brand-cream transition-all duration-300; }
-  .btn-ghost { @apply inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-stone/30 text-brand-charcoal hover:border-brand-charcoal transition-all duration-300; }
-  .btn-link { @apply inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-caps text-brand-amber hover:text-brand-amberLight transition-colors duration-200; }
-  .section-padding { @apply px-4 sm:px-6 lg:px-16 py-12 lg:py-20; }
-  .badge { @apply inline-block px-3 py-1 rounded-btn font-mono text-[10px] uppercase tracking-caps border; }
-  .badge-amber { @apply badge border-brand-amber/40 text-brand-amber; }
-  .badge-forest { @apply badge border-brand-forest/40 text-brand-forest; }
+  .accent-text { @apply text-brand-warm italic; font-family: 'DM Serif Display', Georgia, serif; }
+  .section-tag { @apply font-mono text-[11px] uppercase tracking-caps text-brand-stone; }
+  .card { @apply bg-white rounded-card p-8 border border-brand-stoneLight/30; }
+  .card-soft { @apply bg-brand-creamDark rounded-card p-8; }
+  .btn-primary { @apply inline-flex items-center justify-center px-7 py-3 rounded-btn font-sans font-medium text-sm bg-brand-warm text-white hover:bg-brand-warmDark transition-all duration-300; }
+  .btn-outline { @apply inline-flex items-center justify-center px-7 py-3 rounded-btn font-sans font-medium text-sm border border-brand-charcoal/20 text-brand-charcoal hover:bg-brand-charcoal hover:text-brand-cream transition-all duration-300; }
+  .btn-link { @apply inline-flex items-center gap-1.5 font-sans text-sm text-brand-warm hover:text-brand-warmDark transition-colors duration-200; }
+  .section-padding { @apply px-4 sm:px-6 lg:px-16 py-16 lg:py-24; }
+  .badge { @apply inline-block px-3 py-1 rounded-full font-mono text-[10px] uppercase tracking-caps; }
+  .badge-warm { @apply badge bg-brand-warm/10 text-brand-warmDark; }
+  .badge-sage { @apply badge bg-brand-sage/10 text-brand-sageDark; }
 }

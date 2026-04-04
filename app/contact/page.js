@@ -1,46 +1,21 @@
 'use client';
 
 import { useState } from 'react';
-import SectionHeading from '../../components/SectionHeading';
-
-const contactMethods = [
-  {
-    icon: (
-      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-      </svg>
-    ),
-    label: 'Email',
-    value: 'lenn@lenngrowth.com',
-    href: 'mailto:lenn@lenngrowth.com',
-  },
-  {
-    icon: (
-      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
-      </svg>
-    ),
-    label: 'LinkedIn',
-    value: 'Connect with me',
-    href: 'https://linkedin.com/in/lenn-a-growth',
-  },
-];
 
 const services = [
   'Ecommerce Growth',
   'Digital Marketing',
   'AI Automation',
-  'Full Stack Growth',
-  'Not sure yet — help me figure it out',
+  'A bit of everything',
+  'Not sure yet',
 ];
 
 const budgets = [
   'Under $1,000/mo',
   '$1,000 - $3,000/mo',
   '$3,000 - $5,000/mo',
-  '$5,000 - $10,000/mo',
-  '$10,000+/mo',
-  'Let\'s talk about it',
+  '$5,000+/mo',
+  'Let\'s figure it out together',
 ];
 
 export default function ContactPage() {
@@ -65,27 +40,26 @@ export default function ContactPage() {
     window.location.href = `mailto:lenn@lenngrowth.com?subject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
   };
 
-  const inputClasses = "w-full px-4 py-3 rounded-btn bg-brand-creamDark border border-brand-stone/20 text-brand-charcoal placeholder-brand-stone/50 focus:outline-none focus:border-brand-amber/50 focus:ring-1 focus:ring-brand-amber/50 text-sm font-sans";
-  const selectClasses = "w-full px-4 py-3 rounded-btn bg-brand-creamDark border border-brand-stone/20 text-brand-charcoal focus:outline-none focus:border-brand-amber/50 focus:ring-1 focus:ring-brand-amber/50 text-sm font-sans appearance-none";
-  const labelClasses = "block font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2";
+  const inputClasses = "w-full px-4 py-3 rounded-btn bg-white border border-brand-stoneLight/30 text-brand-charcoal placeholder-brand-stone/50 focus:outline-none focus:border-brand-warm/50 focus:ring-1 focus:ring-brand-warm/50 text-sm font-sans";
+  const labelClasses = "block text-xs font-sans font-medium text-brand-charcoal mb-2";
 
   return (
     <>
       {/* Hero */}
-      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
-        <div className="max-w-4xl mx-auto text-center">
-          <span className="section-tag mb-6 block">Let&apos;s Talk</span>
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
-            Tell me where you&apos;re <span className="accent-text">stuck.</span>
+      <section className="section-padding pt-28 lg:pt-40">
+        <div className="max-w-3xl mx-auto text-center">
+          <span className="section-tag mb-4 block">Contact</span>
+          <h1 className="font-display text-4xl sm:text-5xl leading-[1.12] mb-6 text-brand-charcoal">
+            Let&apos;s have a <span className="accent-text">conversation.</span>
           </h1>
-          <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
-            No sales pitch. No 47-slide deck. Just a real conversation about your business and what it would take to move the numbers that matter. I respond within 24 hours.
+          <p className="text-brand-stone leading-relaxed max-w-xl mx-auto">
+            Tell me a bit about your business and what you&apos;re looking for. I&apos;ll get back to you within a day — usually sooner.
           </p>
         </div>
       </section>
 
-      {/* Contact Form + Info */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 py-16">
+      {/* Form + Sidebar */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-4">
         <div className="grid lg:grid-cols-3 gap-8">
           {/* Form */}
           <div className="lg:col-span-2">
@@ -93,11 +67,11 @@ export default function ContactPage() {
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
                   <label className={labelClasses}>Your Name *</label>
-                  <input type="text" name="name" required value={formData.name} onChange={handleChange} placeholder="John Smith" className={inputClasses} />
+                  <input type="text" name="name" required value={formData.name} onChange={handleChange} placeholder="Jane Smith" className={inputClasses} />
                 </div>
                 <div>
                   <label className={labelClasses}>Email *</label>
-                  <input type="email" name="email" required value={formData.email} onChange={handleChange} placeholder="john@company.com" className={inputClasses} />
+                  <input type="email" name="email" required value={formData.email} onChange={handleChange} placeholder="jane@company.com" className={inputClasses} />
                 </div>
               </div>
 
@@ -108,40 +82,36 @@ export default function ContactPage() {
 
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
-                  <label className={labelClasses}>What Do You Need Help With?</label>
-                  <select name="service" value={formData.service} onChange={handleChange} className={selectClasses}>
-                    <option value="">Select one</option>
-                    {services.map((s) => (
-                      <option key={s} value={s}>{s}</option>
-                    ))}
+                  <label className={labelClasses}>What can I help with?</label>
+                  <select name="service" value={formData.service} onChange={handleChange} className={`${inputClasses} appearance-none`}>
+                    <option value="">Pick one</option>
+                    {services.map((s) => (<option key={s} value={s}>{s}</option>))}
                   </select>
                 </div>
                 <div>
-                  <label className={labelClasses}>Monthly Budget</label>
-                  <select name="budget" value={formData.budget} onChange={handleChange} className={selectClasses}>
-                    <option value="">Select a range</option>
-                    {budgets.map((b) => (
-                      <option key={b} value={b}>{b}</option>
-                    ))}
+                  <label className={labelClasses}>Budget (rough is fine)</label>
+                  <select name="budget" value={formData.budget} onChange={handleChange} className={`${inputClasses} appearance-none`}>
+                    <option value="">Pick a range</option>
+                    {budgets.map((b) => (<option key={b} value={b}>{b}</option>))}
                   </select>
                 </div>
               </div>
 
               <div>
-                <label className={labelClasses}>What&apos;s Going On? *</label>
+                <label className={labelClasses}>Tell me about your business *</label>
                 <textarea
                   name="message"
                   required
                   rows={5}
                   value={formData.message}
                   onChange={handleChange}
-                  placeholder="What's working? What's not? What would success look like 6 months from now?"
+                  placeholder="What do you sell? What's working? What's frustrating? No wrong answers here."
                   className={`${inputClasses} resize-none`}
                 />
               </div>
 
               <button type="submit" className="btn-primary w-full sm:w-auto">
-                Send It Over
+                Send Message
               </button>
             </form>
           </div>
@@ -149,58 +119,31 @@ export default function ContactPage() {
           {/* Sidebar */}
           <div className="space-y-6">
             <div className="card p-8">
-              <h3 className="font-display text-h2 mb-6 text-brand-charcoal">Reach Out Directly</h3>
-              <div className="space-y-5">
-                {contactMethods.map((method, i) => (
-                  <a
-                    key={i}
-                    href={method.href}
-                    target={method.href.startsWith('http') ? '_blank' : undefined}
-                    rel={method.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-                    className="flex items-center gap-4 group"
-                  >
-                    <div className="w-10 h-10 rounded-card bg-brand-amber/10 flex items-center justify-center text-brand-amber group-hover:bg-brand-amber/20 transition-colors">
-                      {method.icon}
-                    </div>
-                    <div>
-                      <div className="font-mono text-[10px] uppercase tracking-caps text-brand-stone">{method.label}</div>
-                      <div className="text-sm font-sans font-medium text-brand-charcoal group-hover:text-brand-amber transition-colors">
-                        {method.value}
-                      </div>
-                    </div>
-                  </a>
-                ))}
+              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">Other Ways to Reach Me</h3>
+              <div className="space-y-4">
+                <a href="mailto:lenn@lenngrowth.com" className="flex items-center gap-3 text-sm text-brand-stone hover:text-brand-charcoal transition-colors">
+                  <svg className="w-5 h-5 text-brand-warm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                  lenn@lenngrowth.com
+                </a>
+                <a href="https://linkedin.com/in/lenn-a-growth" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-sm text-brand-stone hover:text-brand-charcoal transition-colors">
+                  <svg className="w-5 h-5 text-brand-warm" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                  </svg>
+                  LinkedIn
+                </a>
               </div>
             </div>
 
             <div className="card p-8">
-              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">Here&apos;s How This Goes</h3>
-              <div className="space-y-4">
-                {[
-                  { step: '1', text: 'You fill this out (takes 2 minutes)' },
-                  { step: '2', text: 'I reply within 24 hours with initial thoughts' },
-                  { step: '3', text: 'We hop on a 30-min call — free, no strings' },
-                  { step: '4', text: 'You get a custom proposal with real numbers' },
-                ].map((item, i) => (
-                  <div key={i} className="flex items-start gap-3">
-                    <div className="w-6 h-6 rounded-full bg-brand-amber/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <span className="font-mono text-[10px] font-medium text-brand-amber">{item.step}</span>
-                    </div>
-                    <p className="text-sm text-brand-stone">{item.text}</p>
-                  </div>
-                ))}
+              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">What Happens Next</h3>
+              <div className="space-y-3 text-sm text-brand-stone">
+                <p>1. You send this form (2 minutes)</p>
+                <p>2. I reply within 24 hours</p>
+                <p>3. We hop on a quick call if it makes sense</p>
+                <p>4. I put together a proposal — no obligation</p>
               </div>
-            </div>
-
-            <div className="bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6">
-              <p className="text-sm text-brand-stone">
-                <strong className="text-brand-amber">More of a DM person?</strong>{' '}
-                Hit me up on{' '}
-                <a href="https://linkedin.com/in/lenn-a-growth" target="_blank" rel="noopener noreferrer" className="text-brand-amber hover:text-brand-amberLight underline">
-                  LinkedIn
-                </a>
-                . Just mention you came from the site.
-              </p>
             </div>
           </div>
         </div>
