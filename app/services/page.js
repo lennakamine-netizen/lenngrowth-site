@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Services',
   description:
-    'Ecommerce growth, digital marketing, and AI automation for small businesses. Simple, honest, effective.',
+    'Ecommerce growth, digital marketing, and AI automation for small businesses.',
 };
 
 const serviceDetails = [
@@ -26,7 +26,7 @@ const serviceDetails = [
       },
       {
         name: 'Product Page Copy',
-        desc: 'Clear, honest copy that helps people understand why your product is right for them.',
+        desc: 'Copy that helps people understand why your product is right for them — and feel confident buying it.',
       },
       {
         name: 'Retention',

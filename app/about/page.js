@@ -10,8 +10,8 @@ export const metadata = {
 const values = [
   {
     number: '01',
-    title: 'Honest Advice',
-    desc: "If something won't work for your business, I'll tell you. I'd rather lose a project than waste your money on the wrong thing.",
+    title: 'Right Fit Matters',
+    desc: "Not every business needs the same thing. I'd rather scope something small that works than sell a big package that doesn't.",
   },
   {
     number: '02',

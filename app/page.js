@@ -80,11 +80,11 @@ export default function HomePage() {
           </span>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-[56px] leading-[1.12] mb-6 text-brand-charcoal">
-            Helping small businesses grow online — <span className="accent-text">honestly.</span>
+            Ecommerce, marketing &amp; AI for <span className="accent-text">growing businesses.</span>
           </h1>
 
           <p className="max-w-xl mx-auto text-brand-stone leading-relaxed mb-10">
-            I&apos;m Lenn. I help business owners figure out what&apos;s working, fix what isn&apos;t, and build simple systems that grow revenue over time. No hype, no jargon.
+            I&apos;m Lenn. I help small businesses sell more online — through better strategy, smarter marketing, and simple automation that saves time.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -195,7 +195,7 @@ export default function HomePage() {
             Not sure where to start?
           </h2>
           <p className="text-brand-stone mb-8">
-            That&apos;s okay. Most people aren&apos;t. Let&apos;s have a quick conversation and I&apos;ll give you my honest take on what would help most.
+            That&apos;s okay. Most people aren&apos;t. Let&apos;s have a quick conversation and figure out what would help most.
           </p>
           <Link href="/contact" className="btn-primary">
             Book a Free Call

@@ -30,7 +30,7 @@ export default function Footer() {
               <span className="font-display text-xl italic text-brand-warm">Growth</span>
             </Link>
             <p className="text-brand-stone text-sm leading-relaxed">
-              Helping small businesses grow online with honest strategy and a little AI.
+              Ecommerce growth, digital marketing, and AI automation for small businesses.
             </p>
           </div>
 
