@@ -80,12 +80,12 @@ export default function HomePage() {
           </span>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[64px] leading-[1.1] mb-6 text-brand-cream">
-            Your competitors are spending more.<br />
-            You need to spend <span className="accent-text">smarter.</span>
+            We build the growth systems<br />
+            that run while you <span className="accent-text">sleep.</span>
           </h1>
 
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-brand-cream/60 leading-relaxed mb-10">
-            We combine ecommerce strategy, performance marketing, and AI automation to help brands grow revenue without burning through budget. No fluff. No vanity metrics. Just the systems that compound.
+            Ecommerce strategy, performance marketing, and AI automation — wired together into one engine. So every dollar, every campaign, and every customer interaction compounds over time.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
