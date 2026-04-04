@@ -59,36 +59,40 @@ export default function ContactPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    // TODO: Connect to Formspree, Netlify Forms, or your preferred form handler
     const mailtoBody = encodeURIComponent(
       `Name: ${formData.name}\nCompany: ${formData.company}\nService: ${formData.service}\nBudget: ${formData.budget}\n\n${formData.message}`
     );
     window.location.href = `mailto:lenn@lenngrowth.com?subject=LennGrowth Inquiry from ${formData.name}&body=${mailtoBody}`;
   };
 
+  const inputClasses = "w-full px-4 py-3 rounded-btn bg-brand-creamDark border border-brand-stone/20 text-brand-charcoal placeholder-brand-stone/50 focus:outline-none focus:border-brand-amber/50 focus:ring-1 focus:ring-brand-amber/50 text-sm font-sans";
+  const selectClasses = "w-full px-4 py-3 rounded-btn bg-brand-creamDark border border-brand-stone/20 text-brand-charcoal focus:outline-none focus:border-brand-amber/50 focus:ring-1 focus:ring-brand-amber/50 text-sm font-sans appearance-none";
+  const labelClasses = "block font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2";
+
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden section-padding pt-28 lg:pt-40 bg-grid">
-        <div className="gradient-orb w-[400px] h-[400px] bg-brand-accent/15 -top-32 right-1/3" />
-        <div className="relative max-w-4xl mx-auto text-center">
-          <SectionHeading
-            tag="Contact"
-            title={<>Let&apos;s Talk <span className="gradient-text">Growth</span></>}
-            description="Ready to scale your business? Fill out the form below and I'll get back to you within 24 hours with a custom plan."
-          />
+      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="section-tag mb-6 block">Contact</span>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
+            Let&apos;s talk <span className="accent-text">growth.</span>
+          </h1>
+          <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
+            Ready to scale your business? Fill out the form below and I&apos;ll get back to you within 24 hours with a custom plan.
+          </p>
         </div>
       </section>
 
       {/* Contact Form + Info */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 -mt-8">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 py-16">
         <div className="grid lg:grid-cols-3 gap-8">
           {/* Form */}
           <div className="lg:col-span-2">
-            <form onSubmit={handleSubmit} className="glass-card p-8 lg:p-10 space-y-6">
+            <form onSubmit={handleSubmit} className="card p-8 lg:p-10 space-y-6">
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">
+                  <label className={labelClasses}>
                     Your Name *
                   </label>
                   <input
@@ -98,11 +102,11 @@ export default function ContactPage() {
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="John Smith"
-                    className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-gray-600 focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm"
+                    className={inputClasses}
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">
+                  <label className={labelClasses}>
                     Email *
                   </label>
                   <input
@@ -112,13 +116,13 @@ export default function ContactPage() {
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="john@company.com"
-                    className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-gray-600 focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm"
+                    className={inputClasses}
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">
+                <label className={labelClasses}>
                   Company / Brand
                 </label>
                 <input
@@ -127,47 +131,47 @@ export default function ContactPage() {
                   value={formData.company}
                   onChange={handleChange}
                   placeholder="Your company name"
-                  className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-gray-600 focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm"
+                  className={inputClasses}
                 />
               </div>
 
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">
+                  <label className={labelClasses}>
                     Service Interested In
                   </label>
                   <select
                     name="service"
                     value={formData.service}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm appearance-none"
+                    className={selectClasses}
                   >
-                    <option value="" className="bg-brand-dark">Select a service</option>
+                    <option value="">Select a service</option>
                     {services.map((s) => (
-                      <option key={s} value={s} className="bg-brand-dark">{s}</option>
+                      <option key={s} value={s}>{s}</option>
                     ))}
                   </select>
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-gray-300 mb-2">
+                  <label className={labelClasses}>
                     Monthly Budget
                   </label>
                   <select
                     name="budget"
                     value={formData.budget}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm appearance-none"
+                    className={selectClasses}
                   >
-                    <option value="" className="bg-brand-dark">Select budget range</option>
+                    <option value="">Select budget range</option>
                     {budgets.map((b) => (
-                      <option key={b} value={b} className="bg-brand-dark">{b}</option>
+                      <option key={b} value={b}>{b}</option>
                     ))}
                   </select>
                 </div>
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-gray-300 mb-2">
+                <label className={labelClasses}>
                   Tell Me About Your Project *
                 </label>
                 <textarea
@@ -177,11 +181,11 @@ export default function ContactPage() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="What are your goals? What challenges are you facing? What does success look like for you?"
-                  className="w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/[0.08] text-white placeholder-gray-600 focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/50 text-sm resize-none"
+                  className={`${inputClasses} resize-none`}
                 />
               </div>
 
-              <button type="submit" className="btn-primary w-full sm:w-auto text-base px-10 py-4">
+              <button type="submit" className="btn-primary w-full sm:w-auto">
                 Send Message
               </button>
             </form>
@@ -190,8 +194,8 @@ export default function ContactPage() {
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Contact Methods */}
-            <div className="glass-card p-8">
-              <h3 className="text-lg font-semibold mb-6">Get in Touch</h3>
+            <div className="card p-8">
+              <h3 className="font-display text-h2 mb-6 text-brand-charcoal">Get in Touch</h3>
               <div className="space-y-5">
                 {contactMethods.map((method, i) => (
                   <a
@@ -201,12 +205,12 @@ export default function ContactPage() {
                     rel={method.href.startsWith('http') ? 'noopener noreferrer' : undefined}
                     className="flex items-center gap-4 group"
                   >
-                    <div className="w-10 h-10 rounded-xl bg-brand-accent/10 flex items-center justify-center text-brand-accent group-hover:bg-brand-accent/20 transition-colors">
+                    <div className="w-10 h-10 rounded-card bg-brand-amber/10 flex items-center justify-center text-brand-amber group-hover:bg-brand-amber/20 transition-colors">
                       {method.icon}
                     </div>
                     <div>
-                      <div className="text-xs text-gray-500">{method.label}</div>
-                      <div className="text-sm font-medium group-hover:text-brand-accent transition-colors">
+                      <div className="font-mono text-[10px] uppercase tracking-caps text-brand-stone">{method.label}</div>
+                      <div className="text-sm font-sans font-medium text-brand-charcoal group-hover:text-brand-amber transition-colors">
                         {method.value}
                       </div>
                     </div>
@@ -216,8 +220,8 @@ export default function ContactPage() {
             </div>
 
             {/* What to expect */}
-            <div className="glass-card p-8">
-              <h3 className="text-lg font-semibold mb-4">What to Expect</h3>
+            <div className="card p-8">
+              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">What to Expect</h3>
               <div className="space-y-4">
                 {[
                   { step: '1', text: 'You fill out this form (2 min)' },
@@ -226,25 +230,25 @@ export default function ContactPage() {
                   { step: '4', text: 'I send you a custom growth proposal' },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
-                    <div className="w-6 h-6 rounded-full bg-brand-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                      <span className="text-xs font-bold text-brand-accent">{item.step}</span>
+                    <div className="w-6 h-6 rounded-full bg-brand-amber/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                      <span className="font-mono text-[10px] font-medium text-brand-amber">{item.step}</span>
                     </div>
-                    <p className="text-sm text-gray-400">{item.text}</p>
+                    <p className="text-sm text-brand-stone">{item.text}</p>
                   </div>
                 ))}
               </div>
             </div>
 
             {/* Quick note */}
-            <div className="bg-brand-accent/5 border border-brand-accent/20 rounded-2xl p-6">
-              <p className="text-sm text-gray-400">
-                <strong className="text-brand-accent">Prefer to chat?</strong>{' '}
+            <div className="bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6">
+              <p className="text-sm text-brand-stone">
+                <strong className="text-brand-amber">Prefer to chat?</strong>{' '}
                 DM me on{' '}
                 <a
                   href="https://linkedin.com/in/lenn-a-growth"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-brand-accent hover:text-brand-accentLight underline"
+                  className="text-brand-amber hover:text-brand-amberLight underline"
                 >
                   LinkedIn
                 </a>{' '}

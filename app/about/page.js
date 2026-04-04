@@ -4,29 +4,29 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'About',
   description:
-    'Meet Lenn Akamine — growth strategist combining marketing expertise with AI automation to help brands scale smarter.',
+    'Meet Lenn Akamine — growth strategist combining marketing expertise with AI automation to help brands build durable online presence.',
 };
 
 const values = [
   {
-    icon: '🎯',
+    number: '01',
     title: 'Results Over Vanity Metrics',
-    desc: "I don't optimize for impressions — I optimize for revenue, profit, and sustainable growth that actually moves your business forward.",
+    desc: "We optimize for revenue, profit, and sustainable growth — not impressions or vanity numbers that don't move the business forward.",
   },
   {
-    icon: '🧠',
+    number: '02',
     title: 'AI-First Thinking',
-    desc: 'Every strategy I build considers how AI can amplify results. Not as a gimmick, but as a genuine force multiplier for your operations.',
+    desc: 'Every strategy considers how AI can amplify results. Not as a gimmick, but as a force multiplier for your operations.',
   },
   {
-    icon: '🤝',
+    number: '03',
     title: 'Radical Transparency',
-    desc: "You'll always know what's working, what isn't, and where your money is going. No black boxes, no jargon, no fluff.",
+    desc: "You always know what's working, what isn't, and where your budget goes. No black boxes, no jargon.",
   },
   {
-    icon: '⚡',
+    number: '04',
     title: 'Speed to Impact',
-    desc: "I move fast and focus on high-leverage actions first. You'll see real results in weeks, not quarters.",
+    desc: "We focus on high-leverage actions first. You'll see real results in weeks, not quarters.",
   },
 ];
 
@@ -52,35 +52,32 @@ export default function AboutPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden section-padding pt-28 lg:pt-40 bg-grid">
-        <div className="gradient-orb w-[400px] h-[400px] bg-brand-accent/15 -top-32 -right-32" />
-        <div className="relative max-w-7xl mx-auto">
+      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
+        <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
-              <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-widest text-brand-accent border border-brand-accent/20 bg-brand-accent/5 mb-6">
-                About
-              </span>
-              <h1 className="text-4xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
-                Hi, I&apos;m <span className="gradient-text">Lenn</span>
+              <span className="section-tag mb-6 block">About</span>
+              <h1 className="font-display text-4xl sm:text-5xl leading-tight mb-6 text-brand-cream">
+                Hi, I&apos;m <span className="accent-text">Lenn.</span>
               </h1>
-              <p className="text-lg text-gray-400 leading-relaxed mb-4">
-                I&apos;m a growth strategist who sits at the intersection of <strong className="text-gray-200">marketing</strong>, <strong className="text-gray-200">ecommerce</strong>, and <strong className="text-gray-200">AI automation</strong>.
+              <p className="text-base text-brand-cream/70 leading-relaxed mb-4">
+                I&apos;m a growth strategist at the intersection of <strong className="text-brand-cream">marketing</strong>, <strong className="text-brand-cream">ecommerce</strong>, and <strong className="text-brand-cream">AI automation</strong>.
               </p>
-              <p className="text-gray-400 leading-relaxed mb-4">
-                I help brands stop guessing and start growing — by building systems that combine proven marketing strategies with cutting-edge AI tools. The result? Faster growth, less busywork, and marketing that actually scales.
+              <p className="text-sm text-brand-cream/50 leading-relaxed mb-4">
+                I help brands stop guessing and start growing — by building systems that combine proven marketing strategies with AI tools. The result is faster growth, less busywork, and marketing that actually scales.
               </p>
-              <p className="text-gray-400 leading-relaxed mb-8">
+              <p className="text-sm text-brand-cream/50 leading-relaxed mb-8">
                 Whether you need to launch an ecommerce brand, automate your marketing operations, or build AI-powered workflows that save your team hours every week — I&apos;ve got you.
               </p>
               <div className="flex gap-4">
-                <Link href="/contact" className="btn-primary">
+                <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
                   Work With Me
                 </Link>
                 <Link
                   href="https://linkedin.com/in/lenn-a-growth"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="btn-secondary"
+                  className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-cream/30 text-brand-cream hover:border-brand-cream transition-all duration-300"
                 >
                   LinkedIn
                 </Link>
@@ -88,13 +85,12 @@ export default function AboutPage() {
             </div>
 
             {/* Photo placeholder */}
-            <div className="glass-card aspect-square max-w-md mx-auto lg:mx-0 flex items-center justify-center">
+            <div className="card-dark aspect-square max-w-md mx-auto lg:mx-0 flex items-center justify-center">
               <div className="text-center p-8">
-                <div className="w-32 h-32 rounded-full bg-gradient-to-br from-brand-accent/20 to-brand-purple/20 flex items-center justify-center mx-auto mb-4">
-                  <span className="text-5xl font-bold gradient-text">LA</span>
+                <div className="w-32 h-32 rounded-full bg-brand-amber/10 flex items-center justify-center mx-auto mb-4">
+                  <span className="font-display text-4xl text-brand-amber">LA</span>
                 </div>
-                <p className="text-sm text-gray-500">Add your photo here</p>
-                <p className="text-xs text-gray-600 mt-1">Replace with a professional headshot</p>
+                <p className="text-xs text-brand-cream/30 font-mono uppercase tracking-caps">Add your photo here</p>
               </div>
             </div>
           </div>
@@ -102,28 +98,28 @@ export default function AboutPage() {
       </section>
 
       {/* Journey */}
-      <section className="section-padding bg-brand-deeper">
+      <section className="section-padding">
         <div className="max-w-4xl mx-auto">
           <SectionHeading
             tag="Journey"
-            title={<>How I Got <span className="gradient-text">Here</span></>}
+            title={<>How I got <span className="accent-text">here.</span></>}
           />
 
           <div className="space-y-8">
             {timeline.map((item, i) => (
               <div key={i} className="flex gap-6">
                 <div className="flex flex-col items-center">
-                  <div className="w-3 h-3 rounded-full bg-gradient-to-br from-brand-accent to-brand-purple flex-shrink-0 mt-2" />
+                  <div className="w-3 h-3 rounded-full bg-brand-amber flex-shrink-0 mt-2" />
                   {i < timeline.length - 1 && (
-                    <div className="w-px h-full bg-gradient-to-b from-brand-accent/30 to-transparent mt-2" />
+                    <div className="w-px h-full bg-brand-amber/20 mt-2" />
                   )}
                 </div>
                 <div className="pb-8">
-                  <span className="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+                  <span className="font-mono text-[10px] uppercase tracking-caps text-brand-amber">
                     {item.period}
                   </span>
-                  <h3 className="text-xl font-semibold mt-1 mb-2">{item.title}</h3>
-                  <p className="text-gray-400 leading-relaxed">{item.desc}</p>
+                  <h3 className="font-display text-h2 mt-1 mb-2 text-brand-charcoal">{item.title}</h3>
+                  <p className="text-sm text-brand-stone leading-relaxed">{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -132,20 +128,22 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section className="section-padding">
+      <section className="section-padding bg-brand-creamDark">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             tag="Values"
-            title={<>How I <span className="gradient-text">Work</span></>}
+            title={<>How I <span className="accent-text">work.</span></>}
             description="Principles that guide every engagement and every decision."
           />
 
           <div className="grid sm:grid-cols-2 gap-6">
             {values.map((v, i) => (
-              <div key={i} className="glass-card p-8">
-                <span className="text-2xl mb-4 block">{v.icon}</span>
-                <h3 className="text-lg font-semibold mb-2">{v.title}</h3>
-                <p className="text-sm text-gray-400 leading-relaxed">{v.desc}</p>
+              <div key={i} className="bg-brand-cream rounded-card p-8">
+                <span className="font-mono text-[10px] uppercase tracking-caps text-brand-amber mb-4 block">
+                  {v.number}
+                </span>
+                <h3 className="font-display text-h2 mb-2 text-brand-charcoal">{v.title}</h3>
+                <p className="text-sm text-brand-stone leading-relaxed">{v.desc}</p>
               </div>
             ))}
           </div>
@@ -153,15 +151,15 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="section-padding bg-brand-deeper">
+      <section className="section-padding bg-brand-charcoal">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Let&apos;s Build Something <span className="gradient-text">Great</span>
+          <h2 className="font-display text-3xl sm:text-4xl text-brand-cream mb-4">
+            Let&apos;s build something <span className="accent-text">lasting.</span>
           </h2>
-          <p className="text-gray-400 mb-8">
-            Ready to scale your business with a partner who gets both the marketing and the tech?
+          <p className="text-brand-cream/50 mb-8">
+            Ready to scale your business with a partner who understands both the marketing and the technology?
           </p>
-          <Link href="/contact" className="btn-primary text-base px-10 py-4">
+          <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
             Start the Conversation
           </Link>
         </div>

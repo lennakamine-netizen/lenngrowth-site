@@ -4,25 +4,25 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Services',
   description:
-    'Ecommerce growth, digital marketing, and AI automation services to scale your business smarter and faster.',
+    'Ecommerce growth, digital marketing, and AI automation services. Clear strategy, deliberate execution, compounding results.',
 };
 
 const serviceDetails = [
   {
     id: 'ecommerce',
-    icon: '🛒',
+    number: '01',
     title: 'Ecommerce Growth',
-    tagline: 'Turn your store into a revenue machine',
+    tagline: 'Turn your store into a reliable revenue engine',
     description:
-      "Whether you're launching a new store or scaling an existing one, I optimize every touchpoint — from your product pages to your checkout flow — to maximize conversions and average order value.",
+      "Whether you're launching a new store or scaling an existing one, we optimize every touchpoint — from product pages to checkout flow — to increase conversions and average order value.",
     capabilities: [
       {
         name: 'Store Strategy & Setup',
-        desc: 'Platform selection, store architecture, and product catalog optimization for maximum discoverability.',
+        desc: 'Platform selection, store architecture, and product catalog optimization for discoverability.',
       },
       {
         name: 'Conversion Rate Optimization',
-        desc: 'A/B testing, heatmap analysis, and UX improvements to turn more visitors into paying customers.',
+        desc: 'A/B testing, heatmap analysis, and UX improvements that turn more visitors into paying customers.',
       },
       {
         name: 'Product Page Optimization',
@@ -36,11 +36,11 @@ const serviceDetails = [
   },
   {
     id: 'marketing',
-    icon: '📈',
+    number: '02',
     title: 'Digital Marketing',
-    tagline: 'Data-driven campaigns that actually convert',
+    tagline: 'Campaigns measured by revenue, not impressions',
     description:
-      "I don't just run ads — I build full-funnel marketing systems that attract, nurture, and convert your ideal customers across every channel that matters.",
+      "We build full-funnel marketing systems that attract, nurture, and convert your ideal customers across every channel that matters.",
     capabilities: [
       {
         name: 'Paid Advertising',
@@ -62,11 +62,11 @@ const serviceDetails = [
   },
   {
     id: 'ai',
-    icon: '🤖',
+    number: '03',
     title: 'AI Automation',
-    tagline: 'Work less, grow more — powered by AI',
+    tagline: 'Work less, grow more — powered by automation',
     description:
-      "I help brands harness AI to automate repetitive work, personalize at scale, and make smarter decisions. This isn't about replacing people — it's about amplifying what your team can do.",
+      "We help brands harness AI to automate repetitive work, personalize at scale, and make smarter decisions. Not about replacing people — about amplifying what your team can do.",
     capabilities: [
       {
         name: 'AI Customer Support',
@@ -92,14 +92,15 @@ export default function ServicesPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden section-padding pt-28 lg:pt-40 bg-grid">
-        <div className="gradient-orb w-[400px] h-[400px] bg-brand-purple/20 -top-32 left-1/2 -translate-x-1/2" />
-        <div className="relative max-w-4xl mx-auto text-center">
-          <SectionHeading
-            tag="Services"
-            title={<>The Full <span className="gradient-text">Growth Stack</span></>}
-            description="Three pillars of growth — ecommerce, marketing, and AI — working together to scale your business faster than any single service could alone."
-          />
+      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="section-tag mb-6 block">Services</span>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
+            The full <span className="accent-text">growth stack.</span>
+          </h1>
+          <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
+            Three pillars of growth — ecommerce, marketing, and AI — working together to scale your business faster than any single service could alone.
+          </p>
         </div>
       </section>
 
@@ -108,18 +109,22 @@ export default function ServicesPage() {
         <section
           key={service.id}
           id={service.id}
-          className={`section-padding ${index % 2 === 1 ? 'bg-brand-deeper' : ''}`}
+          className={`section-padding ${index % 2 === 1 ? 'bg-brand-charcoal text-brand-cream' : ''}`}
         >
           <div className="max-w-7xl mx-auto">
             <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
               {/* Left: Info */}
               <div>
-                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-brand-accent/20 to-brand-purple/20 flex items-center justify-center mb-6">
-                  <span className="text-3xl">{service.icon}</span>
-                </div>
-                <h2 className="text-3xl sm:text-4xl font-bold mb-2">{service.title}</h2>
-                <p className="text-brand-accent font-medium mb-4">{service.tagline}</p>
-                <p className="text-gray-400 leading-relaxed mb-8">{service.description}</p>
+                <span className="font-mono text-[10px] uppercase tracking-caps text-brand-amber mb-4 block">
+                  {service.number}
+                </span>
+                <h2 className="font-display text-3xl sm:text-4xl mb-2">{service.title}</h2>
+                <p className={`font-sans text-sm font-medium mb-4 ${index % 2 === 1 ? 'text-brand-amberLight' : 'text-brand-amber'}`}>
+                  {service.tagline}
+                </p>
+                <p className={`leading-relaxed mb-8 text-sm ${index % 2 === 1 ? 'text-brand-cream/60' : 'text-brand-stone'}`}>
+                  {service.description}
+                </p>
                 <Link href="/contact" className="btn-primary">
                   Discuss Your Project
                 </Link>
@@ -128,16 +133,18 @@ export default function ServicesPage() {
               {/* Right: Capabilities */}
               <div className="space-y-4">
                 {service.capabilities.map((cap, i) => (
-                  <div key={i} className="glass-card p-6 hover:bg-white/[0.05] transition-all duration-300">
+                  <div key={i} className={`rounded-card p-6 transition-all duration-300 ${index % 2 === 1 ? 'bg-brand-charcoalMid hover:bg-brand-charcoalMid/80' : 'card hover:shadow-sm'}`}>
                     <div className="flex items-start gap-4">
-                      <div className="w-8 h-8 rounded-lg bg-brand-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-                        <svg className="w-4 h-4 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <div className="w-8 h-8 rounded-card bg-brand-amber/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                        <svg className="w-4 h-4 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                         </svg>
                       </div>
                       <div>
-                        <h4 className="font-semibold mb-1">{cap.name}</h4>
-                        <p className="text-sm text-gray-400 leading-relaxed">{cap.desc}</p>
+                        <h4 className="font-sans font-medium text-sm mb-1">{cap.name}</h4>
+                        <p className={`text-sm leading-relaxed ${index % 2 === 1 ? 'text-brand-cream/50' : 'text-brand-stone'}`}>
+                          {cap.desc}
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -151,23 +158,20 @@ export default function ServicesPage() {
       {/* Pricing CTA */}
       <section className="section-padding">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="glass-card p-12 lg:p-16 relative overflow-hidden">
-            <div className="gradient-orb w-[250px] h-[250px] bg-brand-accent/10 -top-16 -right-16" />
-            <div className="relative">
-              <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-                Custom <span className="gradient-text">Pricing</span> for Every Stage
-              </h2>
-              <p className="text-gray-400 max-w-xl mx-auto mb-8">
-                Whether you&apos;re a startup needing a single service or an established brand ready for the full stack — I&apos;ll build a package that fits your budget and goals.
-              </p>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Link href="/contact" className="btn-primary">
-                  Get a Custom Quote
-                </Link>
-                <Link href="/portfolio" className="btn-secondary">
-                  See Past Results
-                </Link>
-              </div>
+          <div className="bg-brand-charcoal rounded-card p-12 lg:p-16">
+            <h2 className="font-display text-3xl sm:text-4xl text-brand-cream mb-4">
+              Custom <span className="accent-text">pricing</span> for every stage.
+            </h2>
+            <p className="text-brand-cream/50 max-w-xl mx-auto mb-8">
+              Whether you&apos;re a startup needing a single service or an established brand ready for the full stack — we&apos;ll build a package that fits your budget and goals.
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
+                Get a Custom Quote
+              </Link>
+              <Link href="/portfolio" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-cream/30 text-brand-cream hover:border-brand-cream transition-all duration-300">
+                See Past Results
+              </Link>
             </div>
           </div>
         </div>

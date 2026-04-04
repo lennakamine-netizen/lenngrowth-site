@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Portfolio',
   description:
-    'Case studies and results from ecommerce brands scaled with AI-powered marketing and automation.',
+    'Case studies and results from ecommerce brands scaled with marketing strategy and AI automation.',
 };
 
 const caseStudies = [
@@ -62,52 +62,50 @@ export default function PortfolioPage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden section-padding pt-28 lg:pt-40 bg-grid">
-        <div className="gradient-orb w-[400px] h-[400px] bg-brand-accent/15 -top-32 left-1/4" />
-        <div className="relative max-w-4xl mx-auto text-center">
-          <SectionHeading
-            tag="Portfolio"
-            title={<>Real Brands, Real <span className="gradient-text">Results</span></>}
-            description="Here's a look at how I've helped ecommerce brands grow with marketing strategy, AI automation, and data-driven execution."
-          />
+      <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
+        <div className="max-w-4xl mx-auto text-center">
+          <span className="section-tag mb-6 block">Portfolio</span>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
+            Real brands, real <span className="accent-text">results.</span>
+          </h1>
+          <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
+            A look at how we&apos;ve helped ecommerce brands grow with marketing strategy, AI automation, and deliberate execution.
+          </p>
         </div>
       </section>
 
       {/* Case Studies */}
-      <section className="section-padding pt-0">
+      <section className="section-padding">
         <div className="max-w-7xl mx-auto space-y-12">
           {caseStudies.map((study, i) => (
-            <div key={i} className="glass-card overflow-hidden">
+            <div key={i} className="card overflow-hidden">
               {/* Header */}
-              <div className="p-8 lg:p-10 border-b border-white/[0.06]">
-                <span className="text-xs font-semibold uppercase tracking-widest text-brand-accent mb-2 block">
+              <div className="p-8 lg:p-10 border-b border-brand-charcoal/[0.06]">
+                <span className="font-mono text-[10px] uppercase tracking-caps text-brand-amber mb-2 block">
                   {study.category}
                 </span>
-                <h2 className="text-2xl sm:text-3xl font-bold">{study.title}</h2>
-                <p className="text-gray-500 text-sm mt-1">{study.subtitle}</p>
+                <h2 className="font-display text-2xl sm:text-3xl text-brand-charcoal">{study.title}</h2>
+                <p className="text-brand-stone text-sm mt-1">{study.subtitle}</p>
               </div>
 
               <div className="p-8 lg:p-10 grid lg:grid-cols-2 gap-10">
                 {/* Left: Story */}
                 <div className="space-y-6">
                   <div>
-                    <h3 className="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-2">
+                    <h3 className="font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2">
                       The Challenge
                     </h3>
-                    <p className="text-gray-400 leading-relaxed text-sm">{study.challenge}</p>
+                    <p className="text-brand-stone leading-relaxed text-sm">{study.challenge}</p>
                   </div>
                   <div>
-                    <h3 className="text-sm font-semibold uppercase tracking-wider text-gray-300 mb-2">
+                    <h3 className="font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2">
                       The Approach
                     </h3>
-                    <p className="text-gray-400 leading-relaxed text-sm">{study.approach}</p>
+                    <p className="text-brand-stone leading-relaxed text-sm">{study.approach}</p>
                   </div>
                   <div className="flex flex-wrap gap-2 pt-2">
                     {study.tags.map((tag, j) => (
-                      <span
-                        key={j}
-                        className="px-3 py-1 text-xs font-medium rounded-full border border-white/10 text-gray-400 bg-white/[0.02]"
-                      >
+                      <span key={j} className="badge-amber">
                         {tag}
                       </span>
                     ))}
@@ -117,12 +115,12 @@ export default function PortfolioPage() {
                 {/* Right: Results */}
                 <div className="grid grid-cols-2 gap-4">
                   {study.results.map((r, j) => (
-                    <div key={j} className="bg-white/[0.02] rounded-xl p-5 border border-white/[0.04]">
-                      <div className="text-xs text-gray-500 uppercase tracking-wider mb-3">
+                    <div key={j} className="bg-brand-cream rounded-card p-5">
+                      <div className="font-mono text-[10px] uppercase tracking-caps text-brand-stone mb-3">
                         {r.metric}
                       </div>
-                      <div className="text-sm text-gray-500 line-through mb-1">{r.before}</div>
-                      <div className="text-2xl font-bold gradient-text">{r.after}</div>
+                      <div className="text-xs text-brand-stone line-through mb-1">{r.before}</div>
+                      <div className="font-display text-2xl text-brand-amber">{r.after}</div>
                     </div>
                   ))}
                 </div>
@@ -134,9 +132,9 @@ export default function PortfolioPage() {
 
       {/* Note about placeholder data */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
-        <div className="bg-brand-accent/5 border border-brand-accent/20 rounded-xl p-6 text-center">
-          <p className="text-sm text-gray-400">
-            <strong className="text-brand-accent">Note:</strong> These are example case studies. Replace them with your real client results as you complete projects.
+        <div className="bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6 text-center">
+          <p className="text-sm text-brand-stone">
+            <strong className="text-brand-amber">Note:</strong> These are example case studies. Replace them with your real client results as you complete projects.
           </p>
         </div>
       </section>
@@ -144,13 +142,13 @@ export default function PortfolioPage() {
       {/* CTA */}
       <section className="section-padding">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl sm:text-4xl font-bold mb-4">
-            Want Results Like <span className="gradient-text">These</span>?
+          <h2 className="font-display text-3xl sm:text-4xl text-brand-charcoal mb-4">
+            Want results like <span className="accent-text">these?</span>
           </h2>
-          <p className="text-gray-400 mb-8">
-            Every business is different. Let&apos;s figure out the fastest path to growth for yours.
+          <p className="text-brand-stone mb-8">
+            Every business is different. Let&apos;s figure out the right path to growth for yours.
           </p>
-          <Link href="/contact" className="btn-primary text-base px-10 py-4">
+          <Link href="/contact" className="btn-primary">
             Book Your Strategy Call
           </Link>
         </div>
