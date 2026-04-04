@@ -7,12 +7,12 @@ const services = [
     icon: '01',
     title: 'Ecommerce Growth',
     description:
-      'Store optimization, product positioning, and conversion funnels that turn browsers into repeat buyers. Built on data, not guesswork.',
+      'Your store gets traffic but not enough sales. We fix that — rebuilding your product pages, checkout flow, and retention loops until every visitor is worth more.',
     features: [
-      'Store setup & optimization',
-      'Conversion rate optimization',
-      'Product page copywriting',
-      'Checkout flow improvements',
+      'Store architecture that converts',
+      'Product pages that sell while you sleep',
+      'Cart recovery that actually recovers',
+      'Post-purchase flows that build loyalty',
     ],
     href: '/services#ecommerce',
   },
@@ -20,12 +20,12 @@ const services = [
     icon: '02',
     title: 'Digital Marketing',
     description:
-      'Paid, organic, and email channels working together — measured by revenue, not impressions. Campaigns that compound over time.',
+      'Most ad spend is wasted. We build full-funnel systems where paid, organic, and email reinforce each other — so every dollar works harder next month than it did this one.',
     features: [
-      'Paid ads (Meta, Google, TikTok)',
-      'SEO & content strategy',
-      'Email & SMS marketing',
-      'Social media management',
+      'Paid ads that pay for themselves',
+      'SEO content that ranks and converts',
+      'Email sequences that drive repeat revenue',
+      'Social that builds real audience',
     ],
     href: '/services#marketing',
   },
@@ -33,12 +33,12 @@ const services = [
     icon: '03',
     title: 'AI Automation',
     description:
-      'Automate repetitive tasks, personalize customer experiences, and make data-backed decisions — so your team can focus on what matters.',
+      'Your team is buried in tasks that a machine could handle in seconds. We set up the AI systems that free your people to do the work only humans can do.',
     features: [
-      'AI-powered customer support',
-      'Marketing automation workflows',
-      'Predictive analytics & insights',
-      'Custom AI tool integration',
+      'Support bots that sound like your brand',
+      'Workflows that run without you',
+      'Analytics that predict, not just report',
+      'Custom AI tools built for your stack',
     ],
     href: '/services#ai',
   },
@@ -46,24 +46,24 @@ const services = [
 
 const stats = [
   { value: '3x', label: 'Average revenue growth' },
-  { value: '60%', label: 'Reduction in manual tasks' },
+  { value: '60%', label: 'Less time on manual tasks' },
   { value: '40+', label: 'Brands scaled' },
-  { value: '2M+', label: 'Ad spend managed' },
+  { value: '$2M+', label: 'Ad spend managed profitably' },
 ];
 
 const testimonials = [
   {
-    quote: "LennGrowth completely transformed our ecommerce operation. Revenue doubled in 6 months with their methodical approach.",
+    quote: "We were stuck at $45K/month for a year. Six months with LennGrowth and we crossed $128K. They didn't just run ads — they rebuilt how our entire funnel works.",
     name: 'Sarah Chen',
     role: 'Founder, Bloom Beauty Co.',
   },
   {
-    quote: "The AI automation setup alone saved us 20+ hours a week. We run leaner and grow faster than before.",
+    quote: "I was working 70-hour weeks doing everything myself. The automation setup freed up 20+ hours a week overnight. Now we grow faster with half the effort.",
     name: 'Marcus Rivera',
     role: 'CEO, Apex Supplements',
   },
   {
-    quote: "A marketing partner who understands data and creativity equally. Our ROAS went from 2x to 5.8x.",
+    quote: "Other agencies showed us dashboards. Lenn showed us profit. Our ROAS went from 2x to 5.8x because he actually understood the business, not just the platform.",
     name: 'Emily Tran',
     role: 'Head of Growth, Nomad Gear',
   },
@@ -80,20 +80,20 @@ export default function HomePage() {
           </span>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-[64px] leading-[1.1] mb-6 text-brand-cream">
-            Build traffic that{' '}
-            <span className="accent-text">compounds.</span>
+            Your competitors are spending more.<br />
+            You need to spend <span className="accent-text">smarter.</span>
           </h1>
 
           <p className="max-w-2xl mx-auto text-base sm:text-lg text-brand-cream/60 leading-relaxed mb-10">
-            We help content-first businesses build durable online presence through clear strategy and deliberate execution. No shortcuts — just compounding growth.
+            We combine ecommerce strategy, performance marketing, and AI automation to help brands grow revenue without burning through budget. No fluff. No vanity metrics. Just the systems that compound.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
-              Start Growing
+              Get Your Growth Plan
             </Link>
             <Link href="/services" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-cream/30 text-brand-cream hover:border-brand-cream transition-all duration-300">
-              View Services
+              See How It Works
             </Link>
           </div>
         </div>
@@ -119,9 +119,9 @@ export default function HomePage() {
       <section className="section-padding">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
-            tag="Services"
-            title={<>Everything you need to <span className="accent-text">scale.</span></>}
-            description="From launching your first ad to building AI-powered automation workflows — we cover the full growth stack so you can focus on your product."
+            tag="What We Do"
+            title={<>Three engines. One <span className="accent-text">growth system.</span></>}
+            description="Most agencies do one thing. We built an integrated stack — ecommerce, marketing, and AI — because the brands that win aren't optimizing in silos."
           />
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -137,26 +137,26 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <SectionHeading
             tag="Process"
-            title={<>How it <span className="accent-text">works.</span></>}
-            description="A clear, repeatable process designed around compounding results."
+            title={<>From audit to <span className="accent-text">acceleration.</span></>}
+            description="We don't start with tactics. We start with understanding your business — then build the systems that move the numbers that matter."
           />
 
           <div className="grid md:grid-cols-3 gap-8">
             {[
               {
                 step: '01',
-                title: 'Discovery & Strategy',
-                desc: 'We audit your current setup, identify growth opportunities, and build a custom roadmap tailored to your goals and budget.',
+                title: 'Deep-Dive Audit',
+                desc: 'We tear apart your current funnel, ad accounts, and operations. You get a brutally honest assessment of where money is leaking — and where the biggest opportunities are hiding.',
               },
               {
                 step: '02',
-                title: 'Build & Launch',
-                desc: 'We implement everything — optimized campaigns, automation workflows, AI integrations — and launch with precision.',
+                title: 'Build the Machine',
+                desc: 'We design and launch the systems — optimized campaigns, automation workflows, AI integrations — that turn your growth from manual labor into a repeatable engine.',
               },
               {
                 step: '03',
-                title: 'Scale & Optimize',
-                desc: 'Continuous monitoring, testing, and optimization to compound your results month over month.',
+                title: 'Compound & Scale',
+                desc: 'Every month, we test, optimize, and expand what works. The goal isn\'t just growth — it\'s growth that gets easier and cheaper over time.',
               },
             ].map((item, i) => (
               <div key={i} className="card-dark p-8 relative">
@@ -175,9 +175,9 @@ export default function HomePage() {
       <section className="section-padding">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
-            tag="Testimonials"
-            title={<>What clients <span className="accent-text">say.</span></>}
-            description="Real results from real brands."
+            tag="Results"
+            title={<>Don&apos;t take our word <span className="accent-text">for it.</span></>}
+            description="Here's what happened when these brands stopped guessing and started building systems."
           />
 
           <div className="grid md:grid-cols-3 gap-6">
@@ -208,13 +208,13 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto text-center">
           <div className="bg-brand-charcoal rounded-card p-12 lg:p-16">
             <h2 className="font-display text-3xl sm:text-4xl text-brand-cream mb-4">
-              Ready to <span className="accent-text">grow?</span>
+              Still scrolling? Let&apos;s just <span className="accent-text">talk.</span>
             </h2>
             <p className="text-brand-cream/50 max-w-xl mx-auto mb-8">
-              Let&apos;s talk about your business goals and build a plan around compounding growth. No pressure — just clarity on your next move.
+              30 minutes. No pitch deck. Just an honest look at your business and where the growth is. If we&apos;re not the right fit, we&apos;ll tell you.
             </p>
             <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
-              Book Your Strategy Call
+              Book a Free Strategy Call
             </Link>
           </div>
         </div>

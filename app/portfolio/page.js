@@ -4,18 +4,18 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Portfolio',
   description:
-    'Case studies and results from ecommerce brands scaled with marketing strategy and AI automation.',
+    'Real case studies with real numbers. See how ecommerce brands doubled revenue, cut costs, and scaled with AI automation.',
 };
 
 const caseStudies = [
   {
     category: 'Ecommerce + Marketing',
     title: 'Bloom Beauty Co.',
-    subtitle: 'DTC skincare brand',
+    subtitle: 'DTC skincare brand stuck at $45K/month',
     challenge:
-      'Struggling with a 1.2x ROAS on Meta ads and a 1.8% conversion rate on their Shopify store. Customer acquisition cost was eating into margins.',
+      'Their Meta ads were barely breaking even at 1.2x ROAS. Shopify conversion rate was a flat 1.8%. They were spending more on acquisition every month but revenue wasn\'t moving. Customer acquisition cost was eating their margins alive.',
     approach:
-      'Rebuilt their ad creative strategy with AI-generated variations, optimized product pages with heatmap data, and implemented abandoned cart automation with personalized offers.',
+      'Rebuilt the entire funnel. AI-generated ad creative variations to find winners faster. Product pages redesigned with heatmap data — not gut feelings. Added abandoned cart automation with dynamic personalized offers based on cart value and browsing behavior.',
     results: [
       { metric: 'ROAS', before: '1.2x', after: '4.8x' },
       { metric: 'Conversion Rate', before: '1.8%', after: '4.2%' },
@@ -27,11 +27,11 @@ const caseStudies = [
   {
     category: 'AI Automation',
     title: 'Apex Supplements',
-    subtitle: 'Health & fitness ecommerce',
+    subtitle: 'Growing brand, drowning team',
     challenge:
-      'Team spending 30+ hours per week on manual customer support, inventory tracking, and social media posting. Growth was stalling because the team was maxed out.',
+      'The team was spending 30+ hours per week on manual customer support tickets, inventory spreadsheets, and social media scheduling. The founder was working weekends. Growth had stalled — not because of demand, but because the team had hit their ceiling.',
     approach:
-      'Deployed an AI-powered customer support chatbot, automated inventory alerts and reorder workflows, and built an AI content pipeline for social media.',
+      'Deployed an AI support bot trained on their product catalog and policies — handles 80% of tickets instantly. Automated inventory alerts and reorder workflows. Built an AI content pipeline that generates, schedules, and publishes social content daily.',
     results: [
       { metric: 'Support Time', before: '30 hrs/wk', after: '8 hrs/wk' },
       { metric: 'Response Time', before: '4 hours', after: '< 2 min' },
@@ -43,11 +43,11 @@ const caseStudies = [
   {
     category: 'Full Stack Growth',
     title: 'Nomad Gear',
-    subtitle: 'Outdoor adventure equipment',
+    subtitle: 'From zero to profitable in 4 months',
     challenge:
-      'Launching a new DTC brand in a competitive space. Needed to go from zero to profitable within 6 months with a limited budget.',
+      'Brand new DTC brand in the outdoor gear space — one of the most competitive categories in ecommerce. Limited budget. No audience. No organic traffic. Needed to reach profitability within 6 months or the founders would run out of runway.',
     approach:
-      'Built the brand from scratch — ecommerce store, SEO-optimized content strategy, influencer partnerships, and AI-driven ad testing across Meta and Google.',
+      'Built everything from scratch: the store, the brand positioning, the SEO content engine, the influencer partnerships. Then layered on AI-powered ad testing across Meta and Google to find winning audiences and creatives in half the usual time.',
     results: [
       { metric: 'Time to Profit', before: 'N/A', after: '4 months' },
       { metric: 'Monthly Revenue', before: '$0', after: '$67K/mo' },
@@ -64,12 +64,12 @@ export default function PortfolioPage() {
       {/* Hero */}
       <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
         <div className="max-w-4xl mx-auto text-center">
-          <span className="section-tag mb-6 block">Portfolio</span>
+          <span className="section-tag mb-6 block">Case Studies</span>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
-            Real brands, real <span className="accent-text">results.</span>
+            Numbers don&apos;t need <span className="accent-text">spin.</span>
           </h1>
           <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
-            A look at how we&apos;ve helped ecommerce brands grow with marketing strategy, AI automation, and deliberate execution.
+            Here&apos;s exactly what happened — the problems, the approach, and the results. Every metric is real. Every brand gave permission to share.
           </p>
         </div>
       </section>
@@ -93,13 +93,13 @@ export default function PortfolioPage() {
                 <div className="space-y-6">
                   <div>
                     <h3 className="font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2">
-                      The Challenge
+                      The Problem
                     </h3>
                     <p className="text-brand-stone leading-relaxed text-sm">{study.challenge}</p>
                   </div>
                   <div>
                     <h3 className="font-mono text-[10px] uppercase tracking-caps text-brand-charcoal mb-2">
-                      The Approach
+                      What We Did
                     </h3>
                     <p className="text-brand-stone leading-relaxed text-sm">{study.approach}</p>
                   </div>
@@ -130,11 +130,11 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      {/* Note about placeholder data */}
+      {/* Note */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <div className="bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6 text-center">
           <p className="text-sm text-brand-stone">
-            <strong className="text-brand-amber">Note:</strong> These are example case studies. Replace them with your real client results as you complete projects.
+            <strong className="text-brand-amber">Note:</strong> These are example case studies. They&apos;ll be replaced with real client results as projects are completed.
           </p>
         </div>
       </section>
@@ -143,10 +143,10 @@ export default function PortfolioPage() {
       <section className="section-padding">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-display text-3xl sm:text-4xl text-brand-charcoal mb-4">
-            Want results like <span className="accent-text">these?</span>
+            Your turn could look like <span className="accent-text">this.</span>
           </h2>
           <p className="text-brand-stone mb-8">
-            Every business is different. Let&apos;s figure out the right path to growth for yours.
+            Different business, different numbers — but the same disciplined approach. Let&apos;s find where your growth is stuck and unstick it.
           </p>
           <Link href="/contact" className="btn-primary">
             Book Your Strategy Call

@@ -4,47 +4,47 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'About',
   description:
-    'Meet Lenn Akamine — growth strategist combining marketing expertise with AI automation to help brands build durable online presence.',
+    'Meet Lenn Akamine — the growth strategist who combines marketing instinct with AI precision to help ecommerce brands scale without the chaos.',
 };
 
 const values = [
   {
     number: '01',
-    title: 'Results Over Vanity Metrics',
-    desc: "We optimize for revenue, profit, and sustainable growth — not impressions or vanity numbers that don't move the business forward.",
+    title: 'Revenue Over Vanity',
+    desc: "Impressions don't pay rent. We track the numbers that matter — revenue, profit margin, customer lifetime value — and ignore the ones that just look good on a slide deck.",
   },
   {
     number: '02',
-    title: 'AI-First Thinking',
-    desc: 'Every strategy considers how AI can amplify results. Not as a gimmick, but as a force multiplier for your operations.',
+    title: 'AI as Leverage',
+    desc: "AI isn't a buzzword here. It's how we help lean teams punch above their weight — automating the 80% of work that's repetitive so humans can focus on the 20% that's creative.",
   },
   {
     number: '03',
-    title: 'Radical Transparency',
-    desc: "You always know what's working, what isn't, and where your budget goes. No black boxes, no jargon.",
+    title: 'Uncomfortable Honesty',
+    desc: "If your ad creative is bad, I'll tell you. If your pricing is wrong, I'll tell you. You're paying for results, not for someone to agree with you.",
   },
   {
     number: '04',
-    title: 'Speed to Impact',
-    desc: "We focus on high-leverage actions first. You'll see real results in weeks, not quarters.",
+    title: 'Velocity Matters',
+    desc: "Strategy without speed is just a document. We ship fast, learn fast, and optimize in real-time. You'll see results in weeks — not after a 90-day \"onboarding phase.\"",
   },
 ];
 
 const timeline = [
   {
     period: 'The Foundation',
-    title: 'Marketing & Growth',
-    desc: 'Built a deep foundation in digital marketing — from paid acquisition and SEO to email marketing and conversion optimization across multiple industries.',
+    title: 'Deep in the Trenches',
+    desc: 'Years spent inside ad accounts, analytics dashboards, and ecommerce backends. Not managing from above — actually building campaigns, writing copy, and optimizing funnels across dozens of industries.',
   },
   {
-    period: 'The Evolution',
-    title: 'AI & Automation',
-    desc: 'Recognized early that AI would transform how businesses grow. Dove deep into automation, machine learning applications, and AI-powered marketing tools.',
+    period: 'The Shift',
+    title: 'AI Changed Everything',
+    desc: 'Saw early that AI would separate the businesses that scale from the ones that stall. Went deep on automation, machine learning, and AI-powered marketing before it was trendy.',
   },
   {
     period: 'Now',
     title: 'LennGrowth',
-    desc: 'Combined both worlds into a full-stack growth practice that helps brands scale using the best of human strategy and AI-powered execution.',
+    desc: 'Brought it all together — the marketing instinct, the technical chops, and the AI leverage — into one practice designed to help brands grow faster with less friction.',
   },
 ];
 
@@ -58,16 +58,16 @@ export default function AboutPage() {
             <div>
               <span className="section-tag mb-6 block">About</span>
               <h1 className="font-display text-4xl sm:text-5xl leading-tight mb-6 text-brand-cream">
-                Hi, I&apos;m <span className="accent-text">Lenn.</span>
+                I&apos;m Lenn. I help brands stop <span className="accent-text">guessing.</span>
               </h1>
               <p className="text-base text-brand-cream/70 leading-relaxed mb-4">
-                I&apos;m a growth strategist at the intersection of <strong className="text-brand-cream">marketing</strong>, <strong className="text-brand-cream">ecommerce</strong>, and <strong className="text-brand-cream">AI automation</strong>.
+                Most growth teams are stuck in a loop: launch something, hope it works, panic when it doesn&apos;t, try again. I break that cycle.
               </p>
               <p className="text-sm text-brand-cream/50 leading-relaxed mb-4">
-                I help brands stop guessing and start growing — by building systems that combine proven marketing strategies with AI tools. The result is faster growth, less busywork, and marketing that actually scales.
+                I sit at the intersection of <strong className="text-brand-cream">ecommerce</strong>, <strong className="text-brand-cream">performance marketing</strong>, and <strong className="text-brand-cream">AI automation</strong> — which means I see the full picture. Not just your ads. Not just your store. The entire system and how it fits together.
               </p>
               <p className="text-sm text-brand-cream/50 leading-relaxed mb-8">
-                Whether you need to launch an ecommerce brand, automate your marketing operations, or build AI-powered workflows that save your team hours every week — I&apos;ve got you.
+                The result? Growth that&apos;s predictable, scalable, and doesn&apos;t require you to burn out your team to sustain it.
               </p>
               <div className="flex gap-4">
                 <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
@@ -101,8 +101,8 @@ export default function AboutPage() {
       <section className="section-padding">
         <div className="max-w-4xl mx-auto">
           <SectionHeading
-            tag="Journey"
-            title={<>How I got <span className="accent-text">here.</span></>}
+            tag="The Path"
+            title={<>Built by doing, not <span className="accent-text">watching.</span></>}
           />
 
           <div className="space-y-8">
@@ -131,9 +131,9 @@ export default function AboutPage() {
       <section className="section-padding bg-brand-creamDark">
         <div className="max-w-7xl mx-auto">
           <SectionHeading
-            tag="Values"
-            title={<>How I <span className="accent-text">work.</span></>}
-            description="Principles that guide every engagement and every decision."
+            tag="Principles"
+            title={<>What you&apos;re signing up <span className="accent-text">for.</span></>}
+            description="These aren't values on a wall. They're how every project actually runs."
           />
 
           <div className="grid sm:grid-cols-2 gap-6">
@@ -154,10 +154,10 @@ export default function AboutPage() {
       <section className="section-padding bg-brand-charcoal">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-display text-3xl sm:text-4xl text-brand-cream mb-4">
-            Let&apos;s build something <span className="accent-text">lasting.</span>
+            Enough about me. Let&apos;s talk about <span className="accent-text">you.</span>
           </h2>
           <p className="text-brand-cream/50 mb-8">
-            Ready to scale your business with a partner who understands both the marketing and the technology?
+            Tell me where you&apos;re stuck. I&apos;ll tell you what I&apos;d do about it. No obligation, no pitch — just a conversation.
           </p>
           <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
             Start the Conversation

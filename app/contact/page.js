@@ -31,7 +31,7 @@ const services = [
   'Digital Marketing',
   'AI Automation',
   'Full Stack Growth',
-  'Other',
+  'Not sure yet — help me figure it out',
 ];
 
 const budgets = [
@@ -40,7 +40,7 @@ const budgets = [
   '$3,000 - $5,000/mo',
   '$5,000 - $10,000/mo',
   '$10,000+/mo',
-  'Not sure yet',
+  'Let\'s talk about it',
 ];
 
 export default function ContactPage() {
@@ -74,12 +74,12 @@ export default function ContactPage() {
       {/* Hero */}
       <section className="bg-brand-charcoal text-brand-cream section-padding pt-28 lg:pt-40">
         <div className="max-w-4xl mx-auto text-center">
-          <span className="section-tag mb-6 block">Contact</span>
+          <span className="section-tag mb-6 block">Let&apos;s Talk</span>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
-            Let&apos;s talk <span className="accent-text">growth.</span>
+            Tell me where you&apos;re <span className="accent-text">stuck.</span>
           </h1>
           <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
-            Ready to scale your business? Fill out the form below and I&apos;ll get back to you within 24 hours with a custom plan.
+            No sales pitch. No 47-slide deck. Just a real conversation about your business and what it would take to move the numbers that matter. I respond within 24 hours.
           </p>
         </div>
       </section>
@@ -92,77 +92,34 @@ export default function ContactPage() {
             <form onSubmit={handleSubmit} className="card p-8 lg:p-10 space-y-6">
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
-                  <label className={labelClasses}>
-                    Your Name *
-                  </label>
-                  <input
-                    type="text"
-                    name="name"
-                    required
-                    value={formData.name}
-                    onChange={handleChange}
-                    placeholder="John Smith"
-                    className={inputClasses}
-                  />
+                  <label className={labelClasses}>Your Name *</label>
+                  <input type="text" name="name" required value={formData.name} onChange={handleChange} placeholder="John Smith" className={inputClasses} />
                 </div>
                 <div>
-                  <label className={labelClasses}>
-                    Email *
-                  </label>
-                  <input
-                    type="email"
-                    name="email"
-                    required
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder="john@company.com"
-                    className={inputClasses}
-                  />
+                  <label className={labelClasses}>Email *</label>
+                  <input type="email" name="email" required value={formData.email} onChange={handleChange} placeholder="john@company.com" className={inputClasses} />
                 </div>
               </div>
 
               <div>
-                <label className={labelClasses}>
-                  Company / Brand
-                </label>
-                <input
-                  type="text"
-                  name="company"
-                  value={formData.company}
-                  onChange={handleChange}
-                  placeholder="Your company name"
-                  className={inputClasses}
-                />
+                <label className={labelClasses}>Company / Brand</label>
+                <input type="text" name="company" value={formData.company} onChange={handleChange} placeholder="Your company name" className={inputClasses} />
               </div>
 
               <div className="grid sm:grid-cols-2 gap-6">
                 <div>
-                  <label className={labelClasses}>
-                    Service Interested In
-                  </label>
-                  <select
-                    name="service"
-                    value={formData.service}
-                    onChange={handleChange}
-                    className={selectClasses}
-                  >
-                    <option value="">Select a service</option>
+                  <label className={labelClasses}>What Do You Need Help With?</label>
+                  <select name="service" value={formData.service} onChange={handleChange} className={selectClasses}>
+                    <option value="">Select one</option>
                     {services.map((s) => (
                       <option key={s} value={s}>{s}</option>
                     ))}
                   </select>
                 </div>
                 <div>
-                  <label className={labelClasses}>
-                    Monthly Budget
-                  </label>
-                  <select
-                    name="budget"
-                    value={formData.budget}
-                    onChange={handleChange}
-                    className={selectClasses}
-                  >
-                    <option value="">Select budget range</option>
+                  <label className={labelClasses}>Monthly Budget</label>
+                  <select name="budget" value={formData.budget} onChange={handleChange} className={selectClasses}>
+                    <option value="">Select a range</option>
                     {budgets.map((b) => (
                       <option key={b} value={b}>{b}</option>
                     ))}
@@ -171,31 +128,28 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <label className={labelClasses}>
-                  Tell Me About Your Project *
-                </label>
+                <label className={labelClasses}>What&apos;s Going On? *</label>
                 <textarea
                   name="message"
                   required
                   rows={5}
                   value={formData.message}
                   onChange={handleChange}
-                  placeholder="What are your goals? What challenges are you facing? What does success look like for you?"
+                  placeholder="What's working? What's not? What would success look like 6 months from now?"
                   className={`${inputClasses} resize-none`}
                 />
               </div>
 
               <button type="submit" className="btn-primary w-full sm:w-auto">
-                Send Message
+                Send It Over
               </button>
             </form>
           </div>
 
           {/* Sidebar */}
           <div className="space-y-6">
-            {/* Contact Methods */}
             <div className="card p-8">
-              <h3 className="font-display text-h2 mb-6 text-brand-charcoal">Get in Touch</h3>
+              <h3 className="font-display text-h2 mb-6 text-brand-charcoal">Reach Out Directly</h3>
               <div className="space-y-5">
                 {contactMethods.map((method, i) => (
                   <a
@@ -219,15 +173,14 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* What to expect */}
             <div className="card p-8">
-              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">What to Expect</h3>
+              <h3 className="font-display text-h2 mb-4 text-brand-charcoal">Here&apos;s How This Goes</h3>
               <div className="space-y-4">
                 {[
-                  { step: '1', text: 'You fill out this form (2 min)' },
-                  { step: '2', text: "I respond within 24 hours" },
-                  { step: '3', text: 'We hop on a free 30-min strategy call' },
-                  { step: '4', text: 'I send you a custom growth proposal' },
+                  { step: '1', text: 'You fill this out (takes 2 minutes)' },
+                  { step: '2', text: 'I reply within 24 hours with initial thoughts' },
+                  { step: '3', text: 'We hop on a 30-min call — free, no strings' },
+                  { step: '4', text: 'You get a custom proposal with real numbers' },
                 ].map((item, i) => (
                   <div key={i} className="flex items-start gap-3">
                     <div className="w-6 h-6 rounded-full bg-brand-amber/10 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -239,20 +192,14 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Quick note */}
             <div className="bg-brand-amber/5 border border-brand-amber/20 rounded-card p-6">
               <p className="text-sm text-brand-stone">
-                <strong className="text-brand-amber">Prefer to chat?</strong>{' '}
-                DM me on{' '}
-                <a
-                  href="https://linkedin.com/in/lenn-a-growth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-brand-amber hover:text-brand-amberLight underline"
-                >
+                <strong className="text-brand-amber">More of a DM person?</strong>{' '}
+                Hit me up on{' '}
+                <a href="https://linkedin.com/in/lenn-a-growth" target="_blank" rel="noopener noreferrer" className="text-brand-amber hover:text-brand-amberLight underline">
                   LinkedIn
-                </a>{' '}
-                and mention you came from the site.
+                </a>
+                . Just mention you came from the site.
               </p>
             </div>
           </div>

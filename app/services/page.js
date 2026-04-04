@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Services',
   description:
-    'Ecommerce growth, digital marketing, and AI automation services. Clear strategy, deliberate execution, compounding results.',
+    'Ecommerce growth, performance marketing, and AI automation — built as one integrated system. Not three separate agencies.',
 };
 
 const serviceDetails = [
@@ -12,25 +12,25 @@ const serviceDetails = [
     id: 'ecommerce',
     number: '01',
     title: 'Ecommerce Growth',
-    tagline: 'Turn your store into a reliable revenue engine',
+    tagline: 'Stop leaving money on the table',
     description:
-      "Whether you're launching a new store or scaling an existing one, we optimize every touchpoint — from product pages to checkout flow — to increase conversions and average order value.",
+      "You're getting traffic. But your conversion rate is stuck, your average order value is flat, and customers buy once and disappear. We fix the entire journey — from the first click to the fifth purchase.",
     capabilities: [
       {
-        name: 'Store Strategy & Setup',
-        desc: 'Platform selection, store architecture, and product catalog optimization for discoverability.',
+        name: 'Store Architecture',
+        desc: 'Navigation, category structure, and product discovery designed around how your customers actually shop — not how your team organized the catalog.',
       },
       {
-        name: 'Conversion Rate Optimization',
-        desc: 'A/B testing, heatmap analysis, and UX improvements that turn more visitors into paying customers.',
+        name: 'Conversion Optimization',
+        desc: 'We A/B test everything that matters. Product pages, CTAs, pricing display, trust signals. Small changes, compounding results.',
       },
       {
-        name: 'Product Page Optimization',
-        desc: 'Compelling copy, strategic imagery guidance, and social proof placement that drives purchases.',
+        name: 'Product Page Copy',
+        desc: 'Your product pages should sell as hard as your best salesperson. We write copy that answers objections before they form.',
       },
       {
-        name: 'Checkout & Retention',
-        desc: 'Cart abandonment recovery, post-purchase flows, and loyalty programs that increase lifetime value.',
+        name: 'Retention & LTV',
+        desc: 'Cart recovery, post-purchase sequences, loyalty programs, and win-back campaigns. Because acquiring a customer is expensive — keeping one shouldn\'t be.',
       },
     ],
   },
@@ -38,25 +38,25 @@ const serviceDetails = [
     id: 'marketing',
     number: '02',
     title: 'Digital Marketing',
-    tagline: 'Campaigns measured by revenue, not impressions',
+    tagline: 'Every dollar should earn its place',
     description:
-      "We build full-funnel marketing systems that attract, nurture, and convert your ideal customers across every channel that matters.",
+      "Running ads without a system is just gambling with better graphics. We build full-funnel marketing machines where paid, organic, and email work together — so your cost per acquisition drops every month.",
     capabilities: [
       {
-        name: 'Paid Advertising',
-        desc: 'ROI-focused campaigns on Meta, Google, TikTok, and emerging platforms with continuous optimization.',
+        name: 'Paid Acquisition',
+        desc: 'Meta, Google, TikTok — we run them all. But we don\'t just optimize for clicks. We optimize for profit, factoring in LTV, margins, and return windows.',
       },
       {
-        name: 'SEO & Content Strategy',
-        desc: 'Keyword research, on-page optimization, and content calendars that build organic traffic over time.',
+        name: 'SEO & Content',
+        desc: 'Content that ranks is only half the battle. We build content systems that rank AND convert — turning organic traffic into revenue, not just pageviews.',
       },
       {
-        name: 'Email & SMS Marketing',
-        desc: 'Automated sequences, segmentation strategies, and campaigns that drive repeat revenue.',
+        name: 'Email & SMS',
+        desc: 'Your email list is your most valuable asset and you\'re probably under-using it. Automated sequences, smart segmentation, and campaigns that drive 30-40% of total revenue.',
       },
       {
-        name: 'Social Media Management',
-        desc: 'Content creation, community management, and growth strategies across key platforms.',
+        name: 'Social Growth',
+        desc: 'Content strategy, community building, and audience development. We help you build an owned audience that doesn\'t disappear when an algorithm changes.',
       },
     ],
   },
@@ -64,25 +64,25 @@ const serviceDetails = [
     id: 'ai',
     number: '03',
     title: 'AI Automation',
-    tagline: 'Work less, grow more — powered by automation',
+    tagline: 'Your team is too talented for busywork',
     description:
-      "We help brands harness AI to automate repetitive work, personalize at scale, and make smarter decisions. Not about replacing people — about amplifying what your team can do.",
+      "You hired smart people. They're spending their days on tasks a machine could do in seconds. We build the AI layer that handles the repetitive work — so your team can focus on strategy, creativity, and the things that actually move the needle.",
     capabilities: [
       {
         name: 'AI Customer Support',
-        desc: 'Intelligent chatbots and support automation that handle 80% of inquiries while maintaining your brand voice.',
+        desc: 'Chatbots that actually help. Trained on your brand voice, your products, your policies. They handle 80% of inquiries so your team handles the 20% that matter.',
       },
       {
         name: 'Marketing Automation',
-        desc: 'AI-powered workflows for lead scoring, content generation, ad optimization, and campaign management.',
+        desc: 'Lead scoring, content generation, ad optimization, campaign triggers — all running in the background while you focus on big-picture strategy.',
       },
       {
         name: 'Predictive Analytics',
-        desc: 'Demand forecasting, customer behavior prediction, and inventory optimization using machine learning.',
+        desc: 'Stop reacting and start anticipating. Demand forecasting, churn prediction, and inventory optimization that catch problems before they cost you money.',
       },
       {
-        name: 'Custom AI Integration',
-        desc: 'Bespoke AI tools and integrations tailored to your specific business processes and tech stack.',
+        name: 'Custom AI Tools',
+        desc: 'Off-the-shelf tools only go so far. We build bespoke AI solutions tailored to your specific workflows, data, and business logic.',
       },
     ],
   },
@@ -96,10 +96,11 @@ export default function ServicesPage() {
         <div className="max-w-4xl mx-auto text-center">
           <span className="section-tag mb-6 block">Services</span>
           <h1 className="font-display text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] mb-6 text-brand-cream">
-            The full <span className="accent-text">growth stack.</span>
+            One growth partner.<br />
+            Not three <span className="accent-text">agencies.</span>
           </h1>
           <p className="text-base text-brand-cream/60 leading-relaxed max-w-2xl mx-auto">
-            Three pillars of growth — ecommerce, marketing, and AI — working together to scale your business faster than any single service could alone.
+            Ecommerce, marketing, and AI don&apos;t work in silos — and neither should your growth team. We built an integrated stack because the compounding happens at the intersections.
           </p>
         </div>
       </section>
@@ -126,7 +127,7 @@ export default function ServicesPage() {
                   {service.description}
                 </p>
                 <Link href="/contact" className="btn-primary">
-                  Discuss Your Project
+                  Let&apos;s Talk About This
                 </Link>
               </div>
 
@@ -160,17 +161,17 @@ export default function ServicesPage() {
         <div className="max-w-4xl mx-auto text-center">
           <div className="bg-brand-charcoal rounded-card p-12 lg:p-16">
             <h2 className="font-display text-3xl sm:text-4xl text-brand-cream mb-4">
-              Custom <span className="accent-text">pricing</span> for every stage.
+              No packages. No <span className="accent-text">tiers.</span>
             </h2>
             <p className="text-brand-cream/50 max-w-xl mx-auto mb-8">
-              Whether you&apos;re a startup needing a single service or an established brand ready for the full stack — we&apos;ll build a package that fits your budget and goals.
+              Every business is at a different stage. We&apos;ll scope the work around your actual goals and budget — not force you into a box someone else designed.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps bg-brand-amber text-white hover:bg-brand-amberLight transition-all duration-300">
-                Get a Custom Quote
+                Get a Custom Proposal
               </Link>
               <Link href="/portfolio" className="inline-flex items-center justify-center px-8 py-3 rounded-btn font-sans font-medium text-xs uppercase tracking-caps border border-brand-cream/30 text-brand-cream hover:border-brand-cream transition-all duration-300">
-                See Past Results
+                See What We&apos;ve Built
               </Link>
             </div>
           </div>
