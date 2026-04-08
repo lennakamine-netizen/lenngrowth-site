@@ -3,15 +3,15 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Blog',
   description:
-    'Practical tips on ecommerce, marketing, and AI automation for small business owners. Written by someone who actually does this stuff.',
+    'Practical tips on ecommerce, marketing, and automation for small business owners. Written by someone who actually does this stuff.',
 };
 
 const posts = [
   {
     slug: '#',
-    category: 'AI',
+    category: 'Automation',
     date: 'Coming Soon',
-    title: '5 AI Tools That Actually Save Time (Not Just Sound Cool)',
+    title: '5 Automation Tools That Actually Save Time (Not Just Sound Cool)',
     excerpt:
       'The specific tools I set up for clients to handle support, content, inventory, and reporting. Practical stuff, not hype.',
     readTime: '8 min',
@@ -36,11 +36,11 @@ const posts = [
   },
   {
     slug: '#',
-    category: 'AI',
+    category: 'Automation',
     date: 'Coming Soon',
-    title: 'Setting Up Email Automation With AI (Step by Step)',
+    title: 'Setting Up Email Automation (Step by Step)',
     excerpt:
-      'How I help clients build email flows with AI-generated content and smart timing. The full walkthrough.',
+      'How I help clients build email flows with automated content, smart segmentation, and timing. The full walkthrough.',
     readTime: '10 min',
   },
   {
@@ -74,7 +74,7 @@ export default function BlogPage() {
             Things I&apos;ve learned <span className="accent-text">along the way.</span>
           </h1>
           <p className="text-brand-stone leading-relaxed max-w-xl mx-auto">
-            Practical tips on ecommerce, marketing, and AI. Written for busy people who just want to know what works.
+            Practical tips on ecommerce, marketing, and automation. Written for busy people who just want to know what works.
           </p>
         </div>
       </section>

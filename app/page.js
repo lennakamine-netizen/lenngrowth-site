@@ -5,6 +5,19 @@ import ServiceCard from '../components/ServiceCard';
 const services = [
   {
     icon: '01',
+    title: 'Automation',
+    description:
+      'Simple automations that save you time — automated customer support, content workflows, and reporting you don\'t have to do manually.',
+    features: [
+      'Automated customer support',
+      'Marketing automation',
+      'Analytics & reporting',
+      'Custom tool setup',
+    ],
+    href: '/services#ai',
+  },
+  {
+    icon: '02',
     title: 'Ecommerce Growth',
     description:
       'I help online stores sell more — better product pages, smoother checkouts, and retention systems that bring customers back.',
@@ -17,7 +30,7 @@ const services = [
     href: '/services#ecommerce',
   },
   {
-    icon: '02',
+    icon: '03',
     title: 'Digital Marketing',
     description:
       'Paid ads, SEO, email — the channels that actually drive revenue for small businesses. I set them up and keep them running.',
@@ -28,19 +41,6 @@ const services = [
       'Social media management',
     ],
     href: '/services#marketing',
-  },
-  {
-    icon: '03',
-    title: 'AI Automation',
-    description:
-      'Simple automations that save you time — AI-powered customer support, content workflows, and reporting you don\'t have to do manually.',
-    features: [
-      'AI customer support',
-      'Marketing automation',
-      'Analytics & reporting',
-      'Custom tool setup',
-    ],
-    href: '/services#ai',
   },
 ];
 
@@ -76,15 +76,15 @@ export default function HomePage() {
       <section className="section-padding pt-28 lg:pt-40">
         <div className="max-w-3xl mx-auto text-center">
           <span className="section-tag mb-4 block">
-            Ecommerce &middot; Marketing &middot; AI
+            Automation &middot; Ecommerce &middot; Marketing
           </span>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-[56px] leading-[1.12] mb-6 text-brand-charcoal">
-            Ecommerce, marketing &amp; AI for <span className="accent-text">growing businesses.</span>
+            Helping small businesses <span className="accent-text">grow online.</span>
           </h1>
 
           <p className="max-w-xl mx-auto text-brand-stone leading-relaxed mb-10">
-            I&apos;m Lenn. I help small businesses sell more online — through better strategy, smarter marketing, and simple automation that saves time.
+            I&apos;m Lenn. I use automation, ecommerce strategy, and digital marketing to help small businesses save time and sell more online.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">

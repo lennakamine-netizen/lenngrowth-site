@@ -3,9 +3,9 @@
 import { useState } from 'react';
 
 const services = [
+  'Automation',
   'Ecommerce Growth',
   'Digital Marketing',
-  'AI Automation',
   'A bit of everything',
   'Not sure yet',
 ];

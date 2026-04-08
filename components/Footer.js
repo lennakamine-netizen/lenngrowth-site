@@ -2,9 +2,9 @@ import Link from 'next/link';
 
 const footerLinks = {
   Services: [
+    { href: '/services#ai', label: 'Automation' },
     { href: '/services#ecommerce', label: 'Ecommerce Growth' },
     { href: '/services#marketing', label: 'Digital Marketing' },
-    { href: '/services#ai', label: 'AI Automation' },
   ],
   Company: [
     { href: '/about', label: 'About' },
@@ -30,7 +30,7 @@ export default function Footer() {
               <span className="font-display text-xl italic text-brand-warm">Growth</span>
             </Link>
             <p className="text-brand-stone text-sm leading-relaxed">
-              Ecommerce growth, digital marketing, and AI automation for small businesses.
+              Automation, ecommerce strategy, and digital marketing for small businesses.
             </p>
           </div>
 

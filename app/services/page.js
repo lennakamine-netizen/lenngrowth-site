@@ -4,13 +4,39 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'Services',
   description:
-    'Ecommerce growth, digital marketing, and AI automation for small businesses.',
+    'Automation, ecommerce growth, and digital marketing for small businesses.',
 };
 
 const serviceDetails = [
   {
-    id: 'ecommerce',
+    id: 'ai',
     number: '01',
+    title: 'Automation',
+    tagline: 'Freeing up your time for the work that matters',
+    description:
+      "You don't need a team of ten to run like one. I set up simple tools and automations that handle the repetitive stuff — so you can spend your time on the things only you can do.",
+    capabilities: [
+      {
+        name: 'Customer Support',
+        desc: 'A chatbot that actually sounds like your brand. Handles common questions instantly so you can focus on the tricky ones.',
+      },
+      {
+        name: 'Marketing Automation',
+        desc: 'Workflows that send the right email, at the right time, to the right person — without you touching a button.',
+      },
+      {
+        name: 'Reporting & Analytics',
+        desc: 'Dashboards that show you what matters. No more digging through spreadsheets to figure out how the business is doing.',
+      },
+      {
+        name: 'Custom Tools',
+        desc: 'If there\'s something specific slowing you down, I can probably build a tool for it. Let\'s talk about what you need.',
+      },
+    ],
+  },
+  {
+    id: 'ecommerce',
+    number: '02',
     title: 'Ecommerce Growth',
     tagline: 'Helping your store convert better',
     description:
@@ -36,7 +62,7 @@ const serviceDetails = [
   },
   {
     id: 'marketing',
-    number: '02',
+    number: '03',
     title: 'Digital Marketing',
     tagline: 'Getting the right people to your site',
     description:
@@ -57,32 +83,6 @@ const serviceDetails = [
       {
         name: 'Social Media',
         desc: 'A realistic social strategy based on what you can actually maintain. Better to do one channel well than three channels poorly.',
-      },
-    ],
-  },
-  {
-    id: 'ai',
-    number: '03',
-    title: 'AI Automation',
-    tagline: 'Freeing up your time for the work that matters',
-    description:
-      "You don't need a team of ten to run like one. I set up simple AI tools and automations that handle the repetitive stuff — so you can spend your time on the things only you can do.",
-    capabilities: [
-      {
-        name: 'Customer Support',
-        desc: 'A chatbot that actually sounds like your brand. Handles common questions instantly so you can focus on the tricky ones.',
-      },
-      {
-        name: 'Marketing Automation',
-        desc: 'Workflows that send the right email, at the right time, to the right person — without you touching a button.',
-      },
-      {
-        name: 'Reporting & Analytics',
-        desc: 'Dashboards that show you what matters. No more digging through spreadsheets to figure out how the business is doing.',
-      },
-      {
-        name: 'Custom Tools',
-        desc: 'If there\'s something specific slowing you down, I can probably build a tool for it. Let\'s talk about what you need.',
       },
     ],
   },

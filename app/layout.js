@@ -5,21 +5,22 @@ import Footer from '../components/Footer';
 export const metadata = {
   metadataBase: new URL('https://lenngrowth.com'),
   title: {
-    default: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
+    default: 'LennGrowth | Automation, Ecommerce & Marketing for Small Business',
     template: '%s | LennGrowth',
   },
   description:
-    'We help content-first businesses build durable online presence through clear strategy and deliberate execution. No shortcuts — just compounding growth.',
+    'Automation, ecommerce strategy, and digital marketing to help small businesses save time and sell more online.',
   keywords: [
-    'ecommerce growth',
-    'AI automation',
-    'digital marketing',
-    'ecommerce optimization',
+    'business automation',
     'marketing automation',
-    'AI marketing',
+    'marketing automation',
+    'ecommerce growth',
+    'ecommerce optimization',
+    'digital marketing',
     'growth strategy',
     'conversion optimization',
     'SEO strategy',
+    'small business automation',
   ],
   authors: [{ name: 'Lenn Akamine' }],
   openGraph: {
@@ -27,9 +28,9 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://lenngrowth.com',
     siteName: 'LennGrowth',
-    title: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
+    title: 'LennGrowth | Automation, Ecommerce & Marketing for Small Business',
     description:
-      'Clear strategy and deliberate execution for content-first businesses. Ecommerce, marketing, and AI automation.',
+      'Automation, ecommerce strategy, and digital marketing to help small businesses save time and sell more online.',
     images: [
       {
         url: '/og-image.png',
@@ -41,9 +42,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LennGrowth | Ecommerce, Marketing & AI Growth Strategy',
+    title: 'LennGrowth | Automation, Ecommerce & Marketing for Small Business',
     description:
-      'Clear strategy and deliberate execution for content-first businesses.',
+      'Automation, ecommerce strategy, and digital marketing for small businesses.',
   },
   robots: {
     index: true,

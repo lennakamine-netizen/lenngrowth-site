@@ -3,7 +3,7 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Work',
   description:
-    'Case studies showing real results for ecommerce brands — revenue growth, cost reduction, and time saved through marketing and AI.',
+    'Case studies showing real results for ecommerce brands — revenue growth, cost reduction, and time saved through marketing and automation.',
 };
 
 const caseStudies = [
@@ -14,7 +14,7 @@ const caseStudies = [
     challenge:
       'Ads were barely breaking even at 1.2x ROAS. The store had a 1.8% conversion rate and acquisition costs were too high to be sustainable.',
     approach:
-      'Tested new ad creative with AI-generated variations, redesigned product pages based on heatmap data, and set up cart abandonment emails with personalized offers.',
+      'Tested new ad creative variations, redesigned product pages based on heatmap data, and set up cart abandonment emails with personalized offers.',
     results: [
       { metric: 'ROAS', before: '1.2x', after: '4.8x' },
       { metric: 'Conversion Rate', before: '1.8%', after: '4.2%' },
@@ -24,20 +24,20 @@ const caseStudies = [
     tags: ['Meta Ads', 'CRO', 'Email', 'Shopify'],
   },
   {
-    category: 'AI Automation',
+    category: 'Automation',
     title: 'Apex Supplements',
     subtitle: 'Health & fitness ecommerce',
     challenge:
       'The team was spending 30+ hours a week on customer support, inventory tracking, and social media. Growth had stalled because everyone was maxed out.',
     approach:
-      'Set up an AI chatbot for common support questions, automated inventory alerts, and built a content pipeline that handles social posting.',
+      'Set up a chatbot for common support questions, automated inventory alerts, and built a content pipeline that handles social posting.',
     results: [
       { metric: 'Support Time', before: '30 hrs/wk', after: '8 hrs/wk' },
       { metric: 'Response Time', before: '4 hours', after: '< 2 min' },
       { metric: 'Content Output', before: '3 posts/wk', after: '14 posts/wk' },
       { metric: 'Revenue', before: '$200K/mo', after: '$340K/mo' },
     ],
-    tags: ['AI Chatbot', 'Automation', 'Content', 'Zapier'],
+    tags: ['Chatbot', 'Automation', 'Content', 'Zapier'],
   },
   {
     category: 'Full Stack',

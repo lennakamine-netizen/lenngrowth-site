@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading';
 export const metadata = {
   title: 'About',
   description:
-    'Meet Lenn — a growth strategist who helps small businesses grow online with marketing, ecommerce, and AI automation.',
+    'Meet Lenn — a growth strategist who helps small businesses grow online with automation, ecommerce strategy, and marketing.',
 };
 
 const values = [
@@ -38,13 +38,13 @@ const timeline = [
   },
   {
     period: 'The Shift',
-    title: 'Discovering AI',
-    desc: 'Started using AI tools early on and realized they could save small businesses an incredible amount of time. Went deep on automation and figured out what actually works vs. what\'s just hype.',
+    title: 'Discovering Automation',
+    desc: 'Started using automation tools early on and realized they could save small businesses an incredible amount of time. Went deep on it and figured out what actually works vs. what\'s just hype.',
   },
   {
     period: 'Now',
     title: 'LennGrowth',
-    desc: 'Brought it all together — the marketing knowledge, the hands-on experience, and the AI tools — to help small businesses grow without needing a big team or a big budget.',
+    desc: 'Brought it all together — the marketing knowledge, the hands-on experience, and the automation tools — to help small businesses grow without needing a big team or a big budget.',
   },
 ];
 
@@ -64,7 +64,7 @@ export default function AboutPage() {
                 I help small business owners grow their online presence. Nothing more complicated than that.
               </p>
               <p className="text-sm text-brand-stone leading-relaxed mb-4">
-                I work at the intersection of ecommerce, marketing, and AI — which basically means I help you sell more stuff online, get more people to your site, and automate the things that eat up your day.
+                I work at the intersection of ecommerce, marketing, and automation — which basically means I help you sell more stuff online, get more people to your site, and automate the things that eat up your day.
               </p>
               <p className="text-sm text-brand-stone leading-relaxed mb-8">
                 I&apos;m not an agency. It&apos;s just me, working directly with you. That means you get my full attention, not an account manager reading from a script.
